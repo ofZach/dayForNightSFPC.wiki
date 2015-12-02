@@ -23,7 +23,7 @@ The coded works should follow these guidelines:
 We have made a short list of artists whose work we would like to re-interpret, and are seeking submissions of coded works that build on the work of these artists. Artists we love (more info below):
  
 * 
-* Bridget Riley
+* [[Bridget Riley|Bridget-Riley]]
 * Muriel Cooper
 * Vera Molnar
 * John & James Whitney
