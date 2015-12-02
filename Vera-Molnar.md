@@ -17,14 +17,14 @@ images https://www.pinterest.com/search/?q=vera+molnar
 galleries
 
 
-http://dam.org/archive/molnar/index.htm http://www.seniorandshopmaker.com/artists/vera-molnar/ 
+* http://dam.org/archive/molnar/index.htm http://www.seniorandshopmaker.com/artists/vera-molnar/ 
 
 
-https://www.artsy.net/artist/vera-molnar-1 http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work 
+* https://www.artsy.net/artist/vera-molnar-1 http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work 
 
-http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes 
+* http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes 
 
-http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
+* http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
 
 
 TOWARD AESTHETIC GUIDELINES FOR PAINTINGS WITH THE AID OF A COMPUTER 
