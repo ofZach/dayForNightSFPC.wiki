@@ -24,7 +24,7 @@ We have made a short list of artists whose work we would like to re-interpret, a
  
 * [[Rosa Menkman|Rosa-Menkman]] 
 * [[Bridget Riley|Bridget-Riley]]
-* Muriel Cooper
+* [[Muriel Cooper|Muriel-Cooper]]
 * [[Vera Molnar|Vera-Molnar]]
 * [[John & James Whitney|John-&-James-Whitney]]
 
