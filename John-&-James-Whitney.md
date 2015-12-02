@@ -2,7 +2,7 @@
 
 
 ### Reading
-* [Digital Harmony: The Life of John Whitney, Computer Animation Pioneer{(http://www.awn.com/mag/issue2.5/2.5pages/2.5moritzwhitney.html)
+* [Digital Harmony: The Life of John Whitney, Computer Animation Pioneer](http://www.awn.com/mag/issue2.5/2.5pages/2.5moritzwhitney.html)
 * ["Fifty Years of Composing Computer Music and Graphics: How Time's New Solid-State Tractability Has Changed Audio-Visual Perspectives"](http://www.jstor.org/stable/1575668) by John Whitney, Sr.
 * ["Digital Harmony"](https://www.dropbox.com/s/cucit93ueyklai1/TheProblem_HowShallMotionPatternTime.pdf?dl=0) this is a chapter from John Whitney's book ['Structured motion begets emotion']("http://www.amazon.com/Digital-Harmony-Complementarity-Music-Visual/dp/007070015X")
 * [Articulated Light, the emergence of Abstract Film in America](https://www.dropbox.com/s/01hu5ly88agf2ro/Articulated%286013%29.pdf?dl=0) by: John Whitney
