@@ -3,7 +3,7 @@
 (b. 1983, Netherlands) is a Dutch artist and theorist who focuses on visual artifacts created by accidents in both analogue and digital media. The visuals she makes result from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. Since 2007 Menkman performs worldwide with her (audio)visual work. In 2011 Menkman released the ‘The Glitch Moment/um’ with the Institute of Network Cultures. (Artist bio via Transfer Gallery)
 
 ## Talks
-* https://www.youtube.com/watch?v=64V-nkVpnes
+* [Benchmarking the deranged: Rosa Menkman at TEDxUtrecht](https://www.youtube.com/watch?v=64V-nkVpnes)
 
 ## Interviews
 * Rhizome [interview] (http://rhizome.org/editorial/2011/oct/20/artist-profile-rosa-menkmen/)
@@ -18,4 +18,7 @@
 ## Publications
 * [The Glitch Momentum](issuu.com/instituteofnetworkcultures/docs/glitchmomentum)
 
+## Examples
 ![works](http://www.blendbureaux.com/wp-content/uploads/2014/08/5268984910_3dfeac3361_b.jpg)
+![works2](http://render.fineartamerica.com/images/images-profile-flow/350/images-medium-large-5/2-new-upload-rosa-menkman.jpg)
+![works3](https://farm8.staticflickr.com/7140/13358602374_d471df4ed1_b.jpg)
