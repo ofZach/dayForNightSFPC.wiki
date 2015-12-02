@@ -3,7 +3,8 @@
 
 ### Bio 
 * Wikipedia
-* [Artist's Site]((http://www.veramolnar.com/))
+![Artist's Site]((http://www.veramolnar.com/))
+
 * [Bio from phillipgalanter.com]([Artist Biography](http://philipgalanter.com/generative_art/wiki/ index.php5?title=Vera_Molnar videos))
 
 
