@@ -1,3 +1,3 @@
-* [[Project Home|wiki]]
+* Project Home
 * Artists
-- [[Bridget Riley|Bridget-Riley]]
+*- [[Bridget Riley|Bridget-Riley]]
