@@ -15,6 +15,6 @@ transcription:
 * [At the MoMA](http://www.moma.org/collection/artists/4929)
 * [Movement in Squares (1961)](http://www.bbc.co.uk/arts/yourpaintings/paintings/movement-in-squares-64038)  ![movementinsquares](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_FHOHxwx6Hpy_p.471168_1447348489639_bridget_movement_squares.jpg?fit=max&w=882)
 * [Current (1964)](http://www.moma.org/collection/works/79998)  ![current](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_FHOHxwx6Hpy_p.471168_1447348221882_bridget_current.jpg?fit=max&w=882)
-* [Cataract III (1967)](http://www.bbc.co.uk/arts/yourpaintings/paintings/cataract-3-177152) 
+* [Cataract III (1967)](http://www.bbc.co.uk/arts/yourpaintings/paintings/cataract-3-177152)  ![cataract](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_FHOHxwx6Hpy_p.471168_1447348969027_bco_bco_p996_large.jpg?fit=max&w=882)
 * [Shadow Play (1990)](http://www.fitzmuseum.cam.ac.uk/pharos/collection_pages/20th_pages/PD.56-1996/FRM_TXT_SE-PD.56-1996.html)
 * [Composition with Circles (2003)](https://www.youtube.com/watch?v=3oWkuVDyKMg)
