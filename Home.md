@@ -26,7 +26,7 @@ We have made a short list of artists whose work we would like to re-interpret, a
 * [[Bridget Riley|Bridget-Riley]]
 * Muriel Cooper
 * Vera Molnar
-* John & James Whitney
+* [[John & James Whitney|John-&-James-Whitney]]
 
 
 ###  Project Examples: 
