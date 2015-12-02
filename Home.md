@@ -22,7 +22,7 @@ The coded works should follow these guidelines:
 ### Project Details:
 We have made a short list of artists whose work we would like to re-interpret, and are seeking submissions of coded works that build on the work of these artists. Artists we love (more info below):
  
-* 
+* [[Rosa Menkman|Rosa-Menkman]] 
 * [[Bridget Riley|Bridget-Riley]]
 * Muriel Cooper
 * Vera Molnar
