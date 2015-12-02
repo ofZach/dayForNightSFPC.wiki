@@ -1,5 +1,4 @@
-![](http://images.npg.org.uk/800_800/3/5/mw200235.jpg)
-
+![](https://hapstancedepart.files.wordpress.com/2011/01/bridget-riley.jpg)
 ### Bio
 * [Wikipedia](https://en.wikipedia.org/wiki/Bridget_Riley)
 * [Tate bio](http://www.tate.org.uk/art/artists/bridget-riley-1845)
