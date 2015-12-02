@@ -8,10 +8,10 @@
 * [Articulated Light, the emergence of Abstract Film in America](https://www.dropbox.com/s/01hu5ly88agf2ro/Articulated%286013%29.pdf?dl=0) by: John Whitney
 
 ### John Whitney 
-### Bio
+  ### Bio
 * Starts working at Lockheed, gains access to military equipment & analog computers Knobs, cranks, etc. (physical machines). High point of inventive mechanical engineering Interviews
 
-### Interviews
+  ### Interviews
 * Screening room - [video](https://www.youtube.com/watch?v=BaW4DTKNflA)
 
 ### Work
