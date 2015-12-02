@@ -1,7 +1,7 @@
 "The design heroine you've probably never heard of" .[[3]" wiki source](https://en.wikipedia.org/wiki/Muriel_Cooper)
 ![Muriel Cooper](http://www.artinamericamagazine.com/files/2014/03/25/img-muriel-cooper-1_152127625282.jpg_x_325x433_c.jpg)
 
-### Biography  
+### Bio 
 Muriel Cooper // (1925 - 1994) // Born in Boston, MA
 * BA from Ohio State in 1944 
 * BFA in design in 1948 and a BS in education in 1951 from Massachusetts College of Art
