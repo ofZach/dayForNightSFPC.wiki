@@ -11,7 +11,7 @@ The coded works should follow these guidelines:
 * Any works in Processing cannot include third-party libraries or anything beyond the built-in functionality of Processing’s environment. 
 * Include variables that can be changed interactively. In the end, these will end up as GUI sliders or something of that sort, but the details on the format for that are still being formed. Just know that a static, still piece is not enough. It has to change in some way. 
 * Your work will be credited on project’s webpage. Make sure to send us a link to your site. 
-* Submitting in oF? Follow the instructions on the github README. 
+* Submitting in oF? Follow the instructions on the [github README](https://github.com/ofZach/dayForNightSFPC/blob/master/README.md). 
 * Submitting in Processing or p5.js? Send it over to lauren@sfpc.io. 
 
 ### Project Details:
