@@ -20,7 +20,9 @@ galleries
 * http://dam.org/archive/molnar/index.htm http://www.seniorandshopmaker.com/artists/vera-molnar/ 
 
 
-* https://www.artsy.net/artist/vera-molnar-1 http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work 
+* [Vera Molnar on Artsy ](https://www.artsy.net/artist/vera-molnar-1 )
+
+http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work 
 
 * http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes 
 
