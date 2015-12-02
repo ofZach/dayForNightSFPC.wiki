@@ -31,3 +31,7 @@ We have made a short list of artists whose work we would like to re-interpret, a
 * Muriel Cooper
 * Vera Molnar
 * John & James Whitney
+
+
+Project Examples: 
+![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_e6Zo9q7mBAs_p.471776_1449017504277_unnamed.png?fit=max&w=882)
