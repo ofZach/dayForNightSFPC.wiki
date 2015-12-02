@@ -22,11 +22,9 @@ galleries
 
 * [Vera Molnar on Artsy ](https://www.artsy.net/artist/vera-molnar-1 )
 
-*[[DAM] // Artists // Phase One // Vera Molnar // Artworks / Bodies of Work](http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work )
-The artworks are merged into 10 bodies of work: series or works grouped by their date of origin.
+*[[DAM] // Artists // Phase One // Vera Molnar // Artworks / Bodies of Work](http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work )The artworks are merged into 10 bodies of work: series or works grouped by their date of origin.
 
-
-* http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes 
+* [Vera Molnar: 144 Trapézes](http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes )
 
 * http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
 
