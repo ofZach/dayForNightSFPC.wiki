@@ -5,8 +5,7 @@
 * [Wikipedia](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r)
 * [Artist's Personal Site](http://www.veramolnar.com/)
 
-* [Bio from phillipgalanter.com]([Artist Biography](http://philipgalanter.com/generative_art/wiki/ index.php5?title=Vera_Molnar videos))
-
+* [Bio from phillipgalanter.com](http://philipgalanter.com/generative_art/wiki/ index.php5?title=Vera_Molnar videos)
 
 ### Writing / Speaking 
 
