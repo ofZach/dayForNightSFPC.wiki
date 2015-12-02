@@ -1,20 +1,16 @@
 ### John & James Whitney
 ![](http://www.jeansegura.fr/imag/img-whitney/John+James-Whitney.jpg)
-Reading
 
 
+### Reading
 • Digital Harmony: The Life of
 John Whitney, Computer Animation Pioneer -
 
-
 • "Fifty Years of Composing Computer Music and Graphics: How Time's New Solid-State Tractability Has Changed Audio-Visual Perspectives" by John Whitney, Sr.
-
 
 • "Digital Harmony" this is a chapter from John Whitney's book:
 
-
 • "Structured motion begets emotion”
-
 
 • “http://www.amazon.com/ Digital-Harmony-Complementarity-Music-Visual/dp/007070015X"
 
