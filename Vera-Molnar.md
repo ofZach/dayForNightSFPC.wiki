@@ -37,3 +37,5 @@ Notes on process in an artist's statement from 1975 // articles by Vera Molnar
 ￼￼￼￼￼￼￼￼
 ### Works 
 ![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_M9yh3cjCUBI_p.468543_1442590520315_molnar-144-trapezes-1--dam-10997-TQWKC-de-2.jpg?fit=max&w=882)
+![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_M9yh3cjCUBI_p.468543_1442590557523_variations89.jpg?fit=max&w=882)
+![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_M9yh3cjCUBI_p.471776_1442592804355_Screen%20Shot%202015-09-18%20at%2012.12.55%20PM.png?fit=max&w=882)
