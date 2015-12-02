@@ -1,6 +1,6 @@
 ![](http://36.media.tumblr.com/b1a3054e02ca0107d92a050c5964e8f5/tumblr_nvqujwSS3G1reahpmo1_500.jpg)
 
-Vera Molnar // [artist's website](http://www.veramolnar.com/)
+### Vera Molnar // [artist's website](http://www.veramolnar.com/)
 
 [Artist Biography](http://philipgalanter.com/generative_art/wiki/ index.php5?title=Vera_Molnar videos)
 
