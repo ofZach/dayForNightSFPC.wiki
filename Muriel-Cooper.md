@@ -25,8 +25,5 @@ Muriel Cooper // (1925 - 1994) // Born in Boston, MA
 ### Writings & Work
 * [“This stands as a sketch for the future”](http://www.dextersinister.org/MEDIA/PDF/Thisstandsasasketchforthefuture.pdf)
 * MIT press [book covers!](http://hyperallergic.com/119074/muriel-cooper-messages-and-means-at-columbia-university/)
-
-### Photos 
-* (http://messagesandmeans.com/image/76528969459)
-* ![Book Cover](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-2_152143432677.jpg)
-* ![book cover 2](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-4_152246226320.jpg)
+** ![Book Cover](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-2_152143432677.jpg)
+** ![book cover 2](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-4_152246226320.jpg)
