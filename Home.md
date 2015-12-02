@@ -1,5 +1,5 @@
 Welcome to the [Day for Night Festival](http://www.dayfornight.io/) SFPC wiki!
-Here you'll find all you need to know for "SFPC / Re:coded" - an SFPC project for Day for Night festival.
+Here you'll find all you need to know for "SFPC / Re:coded" 
 
 
 Project Summary
