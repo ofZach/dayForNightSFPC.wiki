@@ -1,5 +1,8 @@
 ### Welcome 
-To the "SFPC / Re:coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project!
+To the "SFPC / Re:coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project! 
+
+
+Submission deadline --> Tues. Dec 8th (12/8/15) 
 
 ### "SFPC / Re:coded" Project Summary  
 Inspired by [ReCode Project](http://recodeproject.com/), SFPC ran a course called “Recreating the Past,” in which they investigated the works of pioneering code artists; attempting to learn from them by recreating and interpreting their works. When approached by the festival organizers to create an installation, [Zach Lieberman ](http://thesystemis.com/)saw a great opportunity to involve his students and ReCode to bring these works to the public in an interactive form.
