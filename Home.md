@@ -1,5 +1,5 @@
 ### Hello!
-Welcome to the [Day for Night Festival](http://www.dayfornight.io/) SFPC wiki!
+Welcome to the [Day for Night Festival](http://www.dayfornight.io/) [SFPC](http://sfpc.io/) wiki!
 
 
 Here you'll find all you need to know for "SFPC / Re:coded" 
