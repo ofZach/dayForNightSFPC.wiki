@@ -5,7 +5,7 @@ Welcome to the [Day for Night Festival](http://www.dayfornight.io/) SFPC wiki!
 Here you'll find all you need to know for "SFPC / Re:coded" 
 
 
-### Project Summary
+### "SFPC / Re:coded" Project Summary
 Inspired by ReCode Project, the School for Poetic Computation ran a course called “Recreating the Past,” in which they investigated the works of pioneering code artists; attempting to learn from them by recreating and interpreting their works. When approached by the festival organizers to create an installation,[Zach Lieberman ](http://thesystemis.com/)saw a great opportunity to involve his students and ReCode to bring these works to the public in an interactive form.
 
 
