@@ -1,4 +1,5 @@
 "The design heroine you've probably never heard of" .[[3]" wiki source](https://en.wikipedia.org/wiki/Muriel_Cooper)
+![Muriel Cooper](http://www.artinamericamagazine.com/files/2014/03/25/img-muriel-cooper-1_152127625282.jpg_x_325x433_c.jpg)
 
 ### Biography  
 Muriel Cooper // (1925 - 1994) // Born in Boston, MA
@@ -14,22 +15,18 @@ Muriel Cooper // (1925 - 1994) // Born in Boston, MA
 * I don't think there are answers.  I think there are thoughts.
 * “If you look at the computer as an environment in which you do multiple tasks, and which is ubiquitous in your life, then it’s even more important that this personalization and configurability take place.”
 
-### VLW (MIT)
-Define/Describe the Visual Language Workshop and its role in the field of Art+Tech: 
-* (http://museum.mit.edu/150/115)
-* (http://www.media.mit.edu/groups/vlw/)
-* (http://t-y-p-o-g-r-a-p-h-y.org/MEDIA/PDF/This-stands-as-a-sketch-for-thefuture-notes.pdf)
-* (http://www.dextersinister.org/MEDIA/PDF/Thisstandsasasketchforthefuture.pdf)
+### Interviews & info on Visual Language Workshop (VLW)
+* [Art In America "This Stands As A Sketch For The Future: Muriel Cooper’s Messages and Means"](http://www.artinamericamagazine.com/news-features/interviews/this-stands-as-a-sketch-for-the-future-muriel-coopers-messages-and-means/)
+* [Visible Language Workshop, Muriel Cooper, 1975](http://museum.mit.edu/150/115)
+* [Archive of VLW](http://www.media.mit.edu/groups/vlw/)
+* [This stands as a sketch for the future](http://www.dextersinister.org/MEDIA/PDF/Thisstandsasasketchforthefuture.pdf)
+* [Podcast](http://messagesandmeans.com/post/77128529451/graphics-and-new-technology-slide-talk-by)
 
 ### Writings & Work
 * [“This stands as a sketch for the future”](http://www.dextersinister.org/MEDIA/PDF/Thisstandsasasketchforthefuture.pdf)
-* [MIT press book covers!](http://hyperallergic.com/119074/muriel-cooper-messages-and-means-at-columbia-university/)
-
-### Exhibitions 
-* (http://www.artinamericamagazine.com/news-features/interviews/this-stands-as-a-sketch-for-the-future-muriel-coopers-messages-and-means/)
-
-### Podcast 
-* (http://messagesandmeans.com/post/77128529451/graphics-and-new-technology-slide-talk-by)
+* MIT press [book covers!](http://hyperallergic.com/119074/muriel-cooper-messages-and-means-at-columbia-university/)
 
 ### Photos 
 * (http://messagesandmeans.com/image/76528969459)
+* ![Book Cover](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-2_152143432677.jpg)
+* ![book cover 2](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-4_152246226320.jpg)
