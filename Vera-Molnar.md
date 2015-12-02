@@ -1,9 +1,11 @@
 ![](http://36.media.tumblr.com/b1a3054e02ca0107d92a050c5964e8f5/tumblr_nvqujwSS3G1reahpmo1_500.jpg)
 
-### Vera Molnar 
 
-### (http://www.veramolnar.com/)
-### [Artist Biography](http://philipgalanter.com/generative_art/wiki/ index.php5?title=Vera_Molnar videos)
+### Bio 
+(http://www.veramolnar.com/)
+[Artist Biography](http://philipgalanter.com/generative_art/wiki/ index.php5?title=Vera_Molnar videos)
+
+### Writing / Speaking 
 
 • [VERA MOLNAR // "LR WAYS" /// 1991](https://youtu.be/kbsGh3fq1uc?t=88 (in German))
 4:04 shows proccess of 4x4 node drawings. translation: in 1959 (!), she invented the “machine imaginaire”, an imaginary computer. back then, there were no computer monitors, which means that she wrote the algorithms without even seeing a visual result. in 1968 she finally got to work with an IBM 370 with an IBM 2250 CRT monitor, and a plotter. in 1968 she started making plotter images based on the algorithms she’d developed a decade before. she was one of the first people to create images using computers.
@@ -30,7 +32,8 @@ http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-tra
 
 * http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
 
-
 TOWARD AESTHETIC GUIDELINES FOR PAINTINGS WITH THE AID OF A COMPUTER 
 Notes on process in an artist's statement from 1975 // articles by Vera Molnar
 ￼￼￼￼￼￼￼￼
+### Works 
+
