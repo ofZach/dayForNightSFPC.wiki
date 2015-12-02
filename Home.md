@@ -1,13 +1,8 @@
-### Hello!
-Welcome to the [Day for Night Festival](http://www.dayfornight.io/) SFPC wiki!
+### Welcome 
+To the "SFPC / Re:coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project!
 
-
-Here you'll find all you need to know for "SFPC / Re:coded" 
-Check out more about [here](http://sfpc.io/)! 
-
-### "SFPC / Re:coded" Project Summary
-Inspired by ReCode Project, the School for Poetic Computation ran a course called “Recreating the Past,” in which they investigated the works of pioneering code artists; attempting to learn from them by recreating and interpreting their works. When approached by the festival organizers to create an installation, [Zach Lieberman ](http://thesystemis.com/)saw a great opportunity to involve his students and ReCode to bring these works to the public in an interactive form.
-
+### "SFPC / Re:coded" Project Summary  
+Inspired by [ReCode Project](http://recodeproject.com/), SFPC ran a course called “Recreating the Past,” in which they investigated the works of pioneering code artists; attempting to learn from them by recreating and interpreting their works. When approached by the festival organizers to create an installation, [Zach Lieberman ](http://thesystemis.com/)saw a great opportunity to involve his students and ReCode to bring these works to the public in an interactive form.
 
 ### Project Guidelines: 
 The coded works should follow these guidelines:
@@ -28,7 +23,11 @@ We have made a short list of artists whose work we would like to re-interpret, a
 * [[Vera Molnar|Vera-Molnar]]
 * [[John & James Whitney|John-&-James-Whitney]]
 
-
 ###  Project Examples: 
 ![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_e6Zo9q7mBAs_p.471776_1449017504277_unnamed.png?fit=max&w=882)
 ![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_e6Zo9q7mBAs_p.471776_1449017508579_unnamed-1.png?fit=max&w=882)
+
+### More info
+* [ReCode Project](http://recodeproject.com/)
+* [SFPC](http://sfpc.io/)
+* [Day for Night Festival](http://www.dayfornight.io/)
