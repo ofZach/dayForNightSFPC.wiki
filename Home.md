@@ -1,24 +1,11 @@
 Welcome to the [Day for Night Festival](http://www.dayfornight.io/) SFPC wiki!
-Here you'll find all you need to know to help with our SFPC 
+Here you'll find all you need to know 
 
-Recreating The Past
-An SFPC project for Day for Night festival
+"SFPC / Re:coded" An SFPC project for Day for Night festival
 
-Project Info: Guidelines, Details, and more 
 
 Project Summary
 Inspired by ReCode Project, the School for Poetic Computation ran a course called “Recreating the Past,” in which they investigated the works of pioneering code artists; attempting to learn from them by recreating and interpreting their works. When approached by the festival organizers to create an installation, Zach Lieberman saw a great opportunity to involve his students and ReCode to bring these works to the public in an interactive form.
-
-
-Project Details:
-We have made a short list of artists whose work we would like to re-interpret, and are seeking submissions of coded works that build on the work of these artists. The artists are listed below and more information can be found in the attached PDF:
-
-Rosa Menkman
-Bridget Riley
-Muriel Cooper
-Vera Molnar
-James and John Whitney 
-
 
 "SFPC / Re:coded" Project Guidelines: 
 The coded works should follow these guidelines:
@@ -30,9 +17,9 @@ The coded works should follow these guidelines:
 * If you want to submit in oF follow the instructions on the github README. 
 * If you want to submit something in Processing or p5.js send your submissions to lauren@sfpc.io. 
 
-
-
-Artists we love (more info below) : 
+Project Details:
+We have made a short list of artists whose work we would like to re-interpret, and are seeking submissions of coded works that build on the work of these artists. Artists we love (more info below):
+ 
 Rosa Menkman
 Bridget Riley
 Muriel Cooper
