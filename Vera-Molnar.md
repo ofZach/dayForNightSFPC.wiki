@@ -9,11 +9,24 @@ Vera Molnar // [artist's website](http://www.veramolnar.com/)
 
 
 • märz galerie mannheim. Vera Molnar 2015. Concentrique 1958 — 2012 - no sound, mostly still images of her work
+
+
 • VERA MOLNAR /// METROPOLIS /// ARTE /// 1996
 (French). More 4x4 grids at 2:58. translation: "I do what I like, and I don't do what I don't like. If I want to paint pink, I'll paint in pink. If I want to go back to black, I'll do that. [...] My real audience was François, [her husband]. I was always nervous when I showed him my work and asked him “This is my new work, do you like it?”, and he would always reply that it was better the week before. But it was like a game between us. [...]"
 images https://www.pinterest.com/search/?q=vera+molnar
 galleries
-http://dam.org/archive/molnar/index.htm http://www.seniorandshopmaker.com/artists/vera-molnar/ https://www.artsy.net/artist/vera-molnar-1 http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
-articles by Vera Molnar
-TOWARD AESTHETIC GUIDELINES FOR PAINTINGS WITH THE AID OF A COMPUTER Notes on process in an artist's statement from 1975
+
+
+http://dam.org/archive/molnar/index.htm http://www.seniorandshopmaker.com/artists/vera-molnar/ 
+
+
+https://www.artsy.net/artist/vera-molnar-1 http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work 
+
+http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes 
+
+http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
+
+
+TOWARD AESTHETIC GUIDELINES FOR PAINTINGS WITH THE AID OF A COMPUTER 
+Notes on process in an artist's statement from 1975 // articles by Vera Molnar
 ￼￼￼￼￼￼￼￼
