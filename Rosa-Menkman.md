@@ -4,16 +4,14 @@
 https://www.youtube.com/watch?v=64V-nkVpnes
 
 ## Interviews
-http://rhizome.org/editorial/2011/oct/20/artist-profile-rosa-menkmen/
-http://dinca.org/interview-with-rosa-menkman-dutch-visualist/5323.htm
-the event that first introduced Rosa to glitch: World Wide Wrong
+* Rhizome [interview] (http://rhizome.org/editorial/2011/oct/20/artist-profile-rosa-menkmen/)
+* Dinca [interview] (http://dinca.org/interview-with-rosa-menkman-dutch-visualist/5323.htm)
+* the event that first introduced Rosa to glitch: [World Wide Wrong](https://www.youtube.com/watch?v=ip3m-oqPKUQ)
 
 ## Works
-[Selected works on her Vimeo channel](https://vimeo.com/r00s)
-
-[Lunar Storm](https://vimeo.com/81799118)
-
-[Solo show at Transfer Gallery (2015)](transfergallery.com/2015/03/ird-rosa-menkman/)
+* [Selected works on her Vimeo channel](https://vimeo.com/r00s)
+* [Lunar Storm](https://vimeo.com/81799118)
+* [Solo show at Transfer Gallery (2015)](transfergallery.com/2015/03/ird-rosa-menkman/)
 
 ## Publications
 [The Glitch Momentum](issuu.com/instituteofnetworkcultures/docs/glitchmomentum)
