@@ -2,8 +2,9 @@
 ### Bio
 (b. 1983, Netherlands) is a Dutch artist and theorist who focuses on visual artifacts created by accidents in both analogue and digital media. The visuals she makes result from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. Since 2007 Menkman performs worldwide with her (audio)visual work. In 2011 Menkman released the ‘The Glitch Moment/um’ with the Institute of Network Cultures. (Artist bio via Transfer Gallery)
 
-## Talks
+## Talks & Writings
 * [Benchmarking the deranged: Rosa Menkman at TEDxUtrecht](https://www.youtube.com/watch?v=64V-nkVpnes)
+* A Vernacular of File Formats [site](http://rosa-menkman.blogspot.com/2010/08/vernacular-of-file-formats-2-workshop.html) or [pdf](https://dl.dropboxusercontent.com/u/9054743/hifi%20Rosa%20Menkman%20-%20A%20Vernacular%20of%20File%20Formats.pdf) - visula exploration on how different types of file manipulation creates varied results
 
 ## Interviews
 * Rhizome [interview] (http://rhizome.org/editorial/2011/oct/20/artist-profile-rosa-menkmen/)
