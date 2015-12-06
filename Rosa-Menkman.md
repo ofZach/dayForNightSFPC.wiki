@@ -4,7 +4,7 @@
 
 ## Talks & Writings
 * [Benchmarking the deranged: Rosa Menkman at TEDxUtrecht](https://www.youtube.com/watch?v=64V-nkVpnes)
-* A Vernacular of File Formats [site](http://rosa-menkman.blogspot.com/2010/08/vernacular-of-file-formats-2-workshop.html) or [pdf](https://dl.dropboxusercontent.com/u/9054743/hifi%20Rosa%20Menkman%20-%20A%20Vernacular%20of%20File%20Formats.pdf) - visula exploration on how different types of file manipulation creates varied results
+* A Vernacular of File Formats [site](http://rosa-menkman.blogspot.com/2010/08/vernacular-of-file-formats-2-workshop.html) or [pdf](https://dl.dropboxusercontent.com/u/9054743/hifi%20Rosa%20Menkman%20-%20A%20Vernacular%20of%20File%20Formats.pdf) - visual exploration on how different types of file manipulation creates varied results
 
 ## Interviews
 * Rhizome [interview] (http://rhizome.org/editorial/2011/oct/20/artist-profile-rosa-menkmen/)
