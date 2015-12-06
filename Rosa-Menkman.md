@@ -27,4 +27,5 @@
 ## Related Resources
 * [Glitch Text Generator](http://animalswithinanimals.com/generator/) How-to's for glitch in CSS embeddable tools
 * [Databending Primer](http://blog.animalswithinanimals.com/2014/10/databending-and-glitch-art-primer-part.html)
+* Glitch YouTube videos [in the browser via CSS](http://animalswithinanimals.com/generator/youtubefilter.html)
 * Sarah's ofGlitch JPG glitch tool https://github.com/sh0w/ofGlitch
