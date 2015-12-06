@@ -23,3 +23,7 @@
 ![works](http://www.blendbureaux.com/wp-content/uploads/2014/08/5268984910_3dfeac3361_b.jpg)
 ![works2](http://render.fineartamerica.com/images/images-profile-flow/350/images-medium-large-5/2-new-upload-rosa-menkman.jpg)
 ![works3](https://farm8.staticflickr.com/7140/13358602374_d471df4ed1_b.jpg)
+
+## Related Resources
+* [Glitch Text Generator](http://animalswithinanimals.com/generator/) How-to's for glitch in CSS embeddable tools
+* Sarah's ofGlitch JPG glitch tool https://github.com/sh0w/ofGlitch
