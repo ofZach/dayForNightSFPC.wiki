@@ -1,5 +1,6 @@
 ![](http://www.jeansegura.fr/imag/img-whitney/John+James-Whitney.jpg)
 
+![](https://s-media-cache-ak0.pinimg.com/originals/be/95/76/be9576bcdac03f91db558293d2e90bb5.jpg)
 
 ### Reading
 * [Digital Harmony: The Life of John Whitney, Computer Animation Pioneer](http://www.awn.com/mag/issue2.5/2.5pages/2.5moritzwhitney.html)
@@ -27,4 +28,3 @@
 * [Variations on a circle](https://www.youtube.com/watch?v=TnU88XWYjEs) 1941-42
 * [Laplis](https://www.youtube.com/watch?v=kzniaKxMr2g) 1966￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼￼
 
-![](https://s-media-cache-ak0.pinimg.com/originals/be/95/76/be9576bcdac03f91db558293d2e90bb5.jpg)
