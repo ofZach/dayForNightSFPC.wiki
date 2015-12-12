@@ -31,7 +31,7 @@ We have made a short list of artists whose work we would like to re-interpret, a
 ![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_e6Zo9q7mBAs_p.471776_1449017508579_unnamed-1.png?fit=max&w=882)
 
 ### More info
-* [Pinterest Board 1](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
+* [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
 * [ReCode Project](http://recodeproject.com/)
 * [SFPC](http://sfpc.io/)
 * [Day for Night Festival](http://www.dayfornight.io/)
