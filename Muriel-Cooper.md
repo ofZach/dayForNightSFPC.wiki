@@ -27,3 +27,7 @@ Muriel Cooper // (1925 - 1994) // Born in Boston, MA
 * MIT press [book covers!](http://hyperallergic.com/119074/muriel-cooper-messages-and-means-at-columbia-university/)
 ![Book Cover](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-2_152143432677.jpg)
 ![book cover 2](http://www.artinamericamagazine.com/files//2014/03/25/img-muriel-cooper-4_152246226320.jpg)
+
+### Misc
+ * [Measures and Means](http://messagesandmeans.com/)
+ * [Walker Art Center Blog](http://blogs.walkerart.org/design/2014/04/09/muriel-cooper-turning-time-into-space/)
