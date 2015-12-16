@@ -10,6 +10,10 @@ In the winter of 1958 she saw an exhibition of Jackson Pollock which was to have
 * [Tate bio](http://www.tate.org.uk/art/artists/bridget-riley-1845)
 * [Venice Biennale bio](http://venicebiennale.britishcouncil.org/people/reference/bridget-riley)
 
+### Quotes
+* ‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’, Riley said of this work. 
+![](http://www.tate.org.uk/art/images/work/T/T00/T00616_10.jpg)
+
 ### Writing / Speaking
 * ["At the End of my Pencil"](www.lrb.co.uk/v31/n19/bridget-riley/at-the-end-of-my-pencil)
 * [Bridget Riley speaks about her work](https://www.youtube.com/watch?v=_G9eGzxQq2U)  
