@@ -1,11 +1,9 @@
 ![](https://hapstancedepart.files.wordpress.com/2011/01/bridget-riley.jpg)
 ### Bio
 
-Riley studied art at Goldsmiths College (1949–52) and graduated with a BA from The Royal College of Art (1952–55). She worked at J. Walter Thompson advertising agency as an illustrator, working part-time until 1962. 
+London-based artist Bridget Riley studied art at Goldsmiths College (1949–52) and graduated with a BA from The Royal College of Art (1952–55). She worked at J. Walter Thompson advertising agency as an illustrator.
 
-In the winter of 1958 she saw an exhibition of Jackson Pollock which was to have a major impact on her. Her early work was figurative with a semi-impressionist style. Between 1958 and 1959 her work at the advertising agency showed her adoption of a style of painting based on the pointillist technique (a technique of painting in which small, distinct dots of color are applied in patterns to form an image). 
-
-Around 1960 she began to develop her signature Op Art style consisting of black and white geometric patterns that explore the dynamism of sight and produce a disorienting effect on the eye.
+In the winter of 1958 she saw an exhibition of Jackson Pollock which was to have a major impact on her. Between '58 and '59 her work at the advertising agency showed her adoption of a style of painting based on the pointillist technique (a technique of painting in which small, distinct dots of color are applied in patterns to form an image). Around '60 she began to develop her signature Op Art style consisting of black and white geometric patterns that explore the dynamism of sight and produce a disorienting effect on the eye.
 
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Bridget_Riley)
