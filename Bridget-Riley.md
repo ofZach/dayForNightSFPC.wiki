@@ -11,7 +11,7 @@ In the winter of 1958 she saw an exhibition of Jackson Pollock which was to have
 * [Venice Biennale bio](http://venicebiennale.britishcouncil.org/people/reference/bridget-riley)
 
 ### Quotes
-* ‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’, Riley said of this work. 
+* _‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’_, Riley said of 'Fall' (this work). 
 ![](http://www.tate.org.uk/art/images/work/T/T00/T00616_10.jpg)
 
 ### Writing / Speaking
