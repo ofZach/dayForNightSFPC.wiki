@@ -35,9 +35,9 @@ We have made a short list of artists whose work we would like to re-interpret, a
 The ReCode Project is a community-driven effort to preserve computer art by translating it into a modern programming language (Processing). Every translated work will be available to the public to learn from, share, and build on.
 
 The project's main goals are:
-*+ Bring pioneering works of computational art back into circulation.
-*+ Offer a learning resource to contemporary practitioners and educators.
-*+ Create an active community.
++ Bring pioneering works of computational art back into circulation.
++ Offer a learning resource to contemporary practitioners and educators.
++ Create an active community.
 
 
 * [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
