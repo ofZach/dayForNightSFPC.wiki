@@ -17,6 +17,9 @@ In the winter of 1958 she saw an exhibition of Jackson Pollock which was to have
 * _‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’_, Riley said of 'Fall' (this work). 
 ![](http://www.tate.org.uk/art/images/work/T/T00/T00616_10.jpg)
 
+“Repetition acts as a sort of amplifier for visual events which seen singularly would hardly be visible. But to make these basic forms release the full visual energy within them, they have to breathe, as it were, to open and close, or to tighten up and relax.”
+— https://www.youtube.com/watch?v=_G9eGzxQq2U
+
 ### Writing / Speaking
 * ["At the End of my Pencil"](www.lrb.co.uk/v31/n19/bridget-riley/at-the-end-of-my-pencil)
 * [Bridget Riley speaks about her work](https://www.youtube.com/watch?v=_G9eGzxQq2U)  
