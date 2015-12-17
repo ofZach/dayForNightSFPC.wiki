@@ -51,6 +51,11 @@ Our motto is: more poetry, less demo.
 
 sfpc.io | twitter: @sfpc | ig: sfpc_nyc | email: info@sfpc.io
 
+### Tools
+Here are tools we used for rebuilding works. They're free, opensource, and have encouraging communities around them. Check them out:  
+* OpenFrameworks: http://openframeworks.cc/  
+* Processing: https://processing.org/
+
 ### Other Cool Things
 * [Day for Night Festival](http://www.dayfornight.io/)
 * [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
