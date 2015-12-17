@@ -1,5 +1,5 @@
 ### Welcome 
-To the "SFPC / Re:coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project! 
+To the "SFPC / re-coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project! 
 
 
 Submission deadline --> Tues. Dec 8th (12/8/15) 
