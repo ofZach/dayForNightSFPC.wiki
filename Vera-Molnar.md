@@ -3,10 +3,6 @@
 "My work always emerges from, and consists of the simplest geometrical shapes ... I like the formal strictness and frugality of geometry, I like the rational purity of mathematics." - Vera Molnar 
 
 
-"This may sound paradoxical, but the machine, which is thought to be cold and inhuman, can help to realize what is most subjective, unattainable, and profound in a human being." - Vera Molnar (Toward Aesthetic Guidelines)"
-
-
-
 ### Bio 
 Vera Molnar is a Hungarian born artist currently residing in France. She studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic art. Considered a pioneer of Computer and Algorithmic arts, she's well recognized for her line work and experimentation with pen plotters.
 
@@ -20,6 +16,10 @@ On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in P
 * [Artist's Personal Site](http://www.veramolnar.com/)
 * [GRAV - Groupe de Recherche d’Art Visuel](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%E2%80%99Art_Visuel)
 
+
+
+### Quotes
+"This may sound paradoxical, but the machine, which is thought to be cold and inhuman, can help to realize what is most subjective, unattainable, and profound in a human being." - Vera Molnar (Toward Aesthetic Guidelines)"
 
 
 
