@@ -1,5 +1,10 @@
 ![](http://www.jeansegura.fr/imag/img-whitney/John+James-Whitney.jpg)
 
+### Bio
+Pioneers of computer graphics, James and John Whitney developed a variety of innovative practices in animation.  Working with airbrush stencils, optical printing, computer-generated graphics, and then simply using light the brothers created abstract-art films in their California studio. 
+
+In the late 1950's John created an analog computer from decommissioned Second World War antiaircraft devices, affording him and James the necessary control to film precise geometric shapes, patterns, and movement. By the 1970s, the two brothers had ventured off in different cinematic directions: John worked with computer programmers to perfect the code behind the movement of animation graphics, while James created highly mystical abstract films. 
+
 ![](https://s-media-cache-ak0.pinimg.com/originals/be/95/76/be9576bcdac03f91db558293d2e90bb5.jpg)
 
 ### Reading
