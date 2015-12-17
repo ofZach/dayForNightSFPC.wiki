@@ -1,5 +1,9 @@
 ![Rosa Portrait](https://upload.wikimedia.org/wikipedia/commons/7/71/Rosa_Menkman_before_GLITCH_Radioshow_in_Chicago.jpg)
 
+"what works for me is late nights and a glass of wine. And learning not to be afraid to break something."
+- Rosa Menkman 
+
+
 "Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning."
 
 
