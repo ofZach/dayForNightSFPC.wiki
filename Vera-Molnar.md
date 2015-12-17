@@ -4,7 +4,8 @@
 
 
 ### Bio 
-Vera Molnar is a Hungarian born artist currently residing in France. She studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic art. Considered a pioneer of Computer and Algorithmic arts, she's known for her line work and experimentation with pen plotters.
+Vera Molnar is a Hungarian born artist currently residing in France. Trained in traditional arts, she studied art history and aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic art. A pioneer of Computer and Algorithmic arts, she's known for her line work and experimentation with pen plotters.
+Her works focus on the breakup of repeating units, often expressed as a series of increasingly fractured images.
 
 Back in the 1960s she co-founded several artist research groups. One in particular was GRAV (Groupe de Recherche d’Art Visuel), a group of eleven opto-kinetic artists. They investigated collaborative approaches to mechanical and kinetic works, focusing on art and computing. They achieved optical effects by using various types of artificial light and mechanical movement.
 
@@ -20,6 +21,9 @@ On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in P
 "People do not necessarily like what they say they like. Their judgments are influenced by factors that have little or nothing to do with the art object that they behold. They are influenced by the opinion of others, by the bias of education, by an object's price, etc" (Toward Aesthetic Guidelines)
 
 ### Links 
+
+* [GRAV (Groupe de Recherche d’Art Visuel)](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%E2%80%99Art_Visuel)
+* [Wiki](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r)
 
 • [VERA MOLNAR // "LR WAYS" /// 1991](https://youtu.be/kbsGh3fq1uc?t=88 (in German))
 4:04 shows proccess of 4x4 node drawings. translation: in 1959 (!), she invented the “machine imaginaire”, an imaginary computer. back then, there were no computer monitors, which means that she wrote the algorithms without even seeing a visual result. in 1968 she finally got to work with an IBM 370 with an IBM 2250 CRT monitor, and a plotter. in 1968 she started making plotter images based on the algorithms she’d developed a decade before. she was one of the first people to create images using computers.
