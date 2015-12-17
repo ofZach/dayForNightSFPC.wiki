@@ -9,6 +9,7 @@ A pioneer of computer arts, she co-founded several artist research groups in the
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r)
 * [Artist's Personal Site](http://www.veramolnar.com/)
+* [GRAV - Groupe de Recherche d’Art Visuel](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%E2%80%99Art_Visuel)
 
 ### Links 
 
