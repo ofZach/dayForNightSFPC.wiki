@@ -1,6 +1,6 @@
 [Rachel Rose Ulgado]()  
 [Thomas Neveling](http://www.art2pano.de/)  
-[Quin Kennedy]()  
+[Quin Kennedy](instagram.com/quinkennedy/)  
 [Rodrigo Carvalho](www.visiophone-lab.com)  
 Calvin Hu  
 [Homa Rahmat](https://www.instagram.com/p__o__d/)  
