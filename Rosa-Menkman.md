@@ -5,7 +5,7 @@ RM
 
 
 ### Bio
-Rosa Menkman is a Dutch artist, theorist, curator and trailblazer in the Glitch video scene. She studied at the 
+Rosa Menkman is a Dutch artist, theorist, and curator. She studied at the 
 University of Amsterdam, and focuses on visual artifacts created by accidents in both analogue and digital media. 
 A trailblazer in the Glitch video scene, her work results from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. Since 2007 Menkman performs worldwide with her (audio)visual work. 
 
