@@ -32,8 +32,7 @@ We have made a short list of artists whose work we would like to re-interpret, a
 
 ### ReCode Project
 
-The [ReCode Project](http://recodeproject.com/) is a community-driven effort to preserve computer art by translating it into a modern programming language (Processing). Every translated work will be available to the public to learn from, share, and build on.
-
+The [ReCode Project](http://recodeproject.com/) is a community-driven effort to preserve computer art by translating it into a modern programming language (Processing). Every translated work will be available to the public to learn from, share, and build on.  
 The project's main goals are:  
 1. Bring pioneering works of computational art back into circulation.  
 2. Offer a learning resource to contemporary practitioners and educators.  
@@ -41,10 +40,9 @@ The project's main goals are:
 
 http://recodeproject.com/ | twitter: @ReCodeProject | email: info@recodeproject.com
 
-* [SFPC](http://sfpc.io/)
+### SFPC
 
-School for Poetic Computation is an artist run school in New York that was founded in 2013. A small group of students and faculty work closely to explore the intersections of code, design, hardware and theory — focusing especially on artistic intervention. It’s a hybrid of a school, residency and research group.
-
+School for Poetic Computation (SFPC) is an artist run school in New York that was founded in 2013. A small group of students and faculty work closely to explore the intersections of code, design, hardware and theory — focusing especially on artistic intervention. It’s a hybrid of a school, residency and research group.  
 Our motto is: more poetry, less demo
 
 web: sfpc.io | twitter: @sfpc | ig: sfpc_nyc | email: info@sfpc.io
