@@ -9,7 +9,7 @@ One important moment in her personal 'glitch-history' was visiting the exhibitio
 
 ## Quotes
 
-"Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning." RM
+"what works for me is late nights and a glass of wine. And learning not to be afraid to break something." RM
 
 "Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning." RM
 
