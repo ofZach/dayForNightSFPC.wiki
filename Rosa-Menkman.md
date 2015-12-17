@@ -1,4 +1,8 @@
 ![Rosa Portrait](http://media.rhizome.org/blog/8417/rosa-menkman_1.jpeg)
+
+"Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning."
+
+
 ### Bio
 (b. 1983, Netherlands) is a Dutch artist and theorist who focuses on visual artifacts created by accidents in both analogue and digital media. The visuals she makes result from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. Since 2007 Menkman performs worldwide with her (audio)visual work. In 2011 Menkman released the ‘The Glitch Moment/um’ with the Institute of Network Cultures. (Artist bio via Transfer Gallery)
 
