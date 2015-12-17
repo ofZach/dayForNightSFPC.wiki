@@ -17,6 +17,8 @@ On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in P
 
 "I do what I like, and I don't do what I don't like. If I want to paint pink, I'll paint in pink. If I want to go back to black, I'll do that. [...] My real audience was François, [her husband]. I was always nervous when I showed him my work and asked him “This is my new work, do you like it?”, and he would always reply that it was better the week before. But it was like a game between us. [...]" VERA MOLNAR /// METROPOLIS /// ARTE /// 1996
 
+"People do not necessarily like what they say they like. Their judgments are influenced by factors that have little or nothing to do with the art object that they behold. They are influenced by the opinion of others, by the bias of education, by an object's price, etc" (Toward Aesthetic Guidelines)
+
 ### Links 
 
 • [VERA MOLNAR // "LR WAYS" /// 1991](https://youtu.be/kbsGh3fq1uc?t=88 (in German))
