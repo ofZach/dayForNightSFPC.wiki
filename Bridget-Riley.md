@@ -1,4 +1,7 @@
 ![](https://hapstancedepart.files.wordpress.com/2011/01/bridget-riley.jpg)
+
+###‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’_, Riley said of 'Fall' (this work). 
+
 ### Bio
 
 London-based artist Bridget Riley studied art at Goldsmiths College (1949–52) and graduated with a BA from The Royal College of Art (1952–55). She worked at J. Walter Thompson advertising agency as an illustrator.
