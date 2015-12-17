@@ -1,7 +1,7 @@
 ![Rosa Portrait](https://upload.wikimedia.org/wikipedia/commons/7/71/Rosa_Menkman_before_GLITCH_Radioshow_in_Chicago.jpg)
 
 "What works for me is late nights and a glass of wine. And learning not to be afraid to break something."
-Rosa Menkman 
+RM
 
 
 ### Bio
