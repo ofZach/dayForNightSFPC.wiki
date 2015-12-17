@@ -1,6 +1,6 @@
 ![](https://hapstancedepart.files.wordpress.com/2011/01/bridget-riley.jpg)
 
-###‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’_, Riley said of 'Fall' (this work). 
+###‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’ - BR
 
 ### Bio
 
