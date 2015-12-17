@@ -42,5 +42,5 @@ Motoi Shimizu
 Oleg Pashkovsky  
 Marcelo Armendáriz  
 Jan Vantomme  
-Reed Tothong
+Reed Tothong  
 Anastasis Germanidis
