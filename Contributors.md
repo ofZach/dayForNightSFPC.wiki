@@ -11,7 +11,7 @@ Josh Giesbrecht
 [Sarah Groff Palermo](http://www.sarahgp.com/)  
 [Andrew Badr](http://www.andrewbadr.com/)  
 [Caterina Lee](http://cargocollective.com/catarinalee)  
-[Michael Walczyk](http://www.michaelwalczyk.com/) 
+[Michael Walczyk](http://www.michaelwalczyk.com/)  
 [Alex Tolar](http://streiten.org/)  
 [Andy Dayton](http://andydayton.com/)  
 [Becca Moore](http://beccadmoore.com/)  
@@ -23,3 +23,10 @@ Josh Giesbrecht
 [Roy Macdonald](http://roymacdonald.github.io/)  
 [Yeseul Song](http://yeseul.com/)  
 [Yosuke Sakai](http://yosuke-sakai.com/)  
+Sara Howorka  
+Motoi Shimizu  
+Oleg Pashkovsky  
+Marcelo Armendáriz  
+Jan Vantomme  
+Reed Tothong
+Anastasis Germanidis
