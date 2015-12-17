@@ -15,8 +15,8 @@ In the late 1950's John created an analog computer from decommissioned Second Wo
 
 ## John Whitney 
 
-### Bio
-* Starts working at Lockheed, gains access to military equipment & analog computers Knobs, cranks, etc. (physical machines). High point of inventive mechanical engineering Interviews
+### Quotes
+* "it was only in the mid 50’s when i began to see these devices that it became clear that there were a great possibilities 4 developing animation machines that would manipulate design in ways that would never be done by hand" [from](https://www.youtube.com/watch?v=5eMSPtm6u5Y)
 
 ### Interviews
 * Screening room - [video](https://www.youtube.com/watch?v=BaW4DTKNflA)
