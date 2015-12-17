@@ -13,7 +13,8 @@ One important moment in her personal 'glitch-history' was visiting the exhibitio
 "Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning." RM
 
 
-
+"While I used to be a commercial photographer, focussing on how to make the best framing and technically perfect photo, now I didn’t need to be perfect anymore. A catharsis of broken, creative energy challenged me to map and explore new possibilities. In my first explorations of the broken image I just saw ruins of lost meaning. After a while I found more than just damage, ravage and chaos; I saw a not yet existing aesthetics and beauty. Lately I am moving away from just formal experimenting and am trying to tell stories about beauty through collapse, tipping points and the tragedy of lost, ‘just not good enough’ signals of obsolete technologies."
+excerpt from interview with DINCA
 
 
 
