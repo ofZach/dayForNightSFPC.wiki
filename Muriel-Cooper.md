@@ -1,5 +1,7 @@
 ![Muriel Cooper](http://www.artinamericamagazine.com/files/2014/03/25/img-muriel-cooper-1_152127625282.jpg_x_325x433_c.jpg)
 
+"I don't think there are answers.  I think there are thoughts." MC
+
 ### Bio 
 Born in Boston, MA Murial Cooper was a pioneering book designer, digital designer, researcher, and educator. She was the longtime art director of the MIT Press, moved on to become founder of MIT's Visible Language Workshop, and later became a co-founder of the MIT Media Lab. In 2007, a New York Times article called her "the design heroine you've probably never heard of".
 
