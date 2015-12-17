@@ -1,5 +1,4 @@
 ![Rosa Portrait](https://upload.wikimedia.org/wikipedia/commons/7/71/Rosa_Menkman_before_GLITCH_Radioshow_in_Chicago.jpg)
-![Rosa Portrait](http://media.rhizome.org/blog/8417/rosa-menkman_1.jpeg)
 
 "Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning."
 
@@ -20,6 +19,8 @@
 * [Selected works on her Vimeo channel](https://vimeo.com/r00s)
 * [Lunar Storm](https://vimeo.com/81799118)
 * [Solo show at Transfer Gallery (2015)](transfergallery.com/2015/03/ird-rosa-menkman/)
+![Rosa Portrait](http://media.rhizome.org/blog/8417/rosa-menkman_1.jpeg)
+
 
 ## Publications
 * [The Glitch Momentum](issuu.com/instituteofnetworkcultures/docs/glitchmomentum)
