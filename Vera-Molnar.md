@@ -2,9 +2,9 @@
 
 
 ### Bio 
-Vera Molnar is a Hungarian born artist currently residing in France. She studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and began making algorithmic art. She's well recognized for her line work and experimentation with pen plotters. In 2005 she received the DAM Digital Arts award for her life's work.  
+Vera Molnar is a Hungarian born artist currently residing in France. She studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and began making algorithmic art. Considered a pioneer of Computer and Algorithmic arts, she's well recognized for her line work and experimentation with pen plotters.
 
-In the 60s she co-founded several artist research groups. One in particular was GRAV (Groupe de Recherche d’Art Visuel), a group of eleven opto-kinetic artists. They investigated collaborative approaches to mechanical and kinetic works, focusing on art and computing. 
+Back in the 1960s she co-founded several artist research groups. One in particular was GRAV (Groupe de Recherche d’Art Visuel), a group of eleven opto-kinetic artists. They investigated collaborative approaches to mechanical and kinetic works, focusing on art and computing. They achieved optical effects by using various types of artificial light and mechanical movement.
 
 On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in Paris where they invited passing participants to involve themselves in various kinetic activities such as having them walk on uneven blocks of wood and/or experience a distorted world by wearing elaborate distorting spectacles.
 
