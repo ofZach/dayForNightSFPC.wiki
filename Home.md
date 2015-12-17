@@ -30,14 +30,14 @@ We have made a short list of artists whose work we would like to re-interpret, a
 ![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_e6Zo9q7mBAs_p.471776_1449017504277_unnamed.png?fit=max&w=882)
 ![](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_e6Zo9q7mBAs_p.471776_1449017508579_unnamed-1.png?fit=max&w=882)
 
-### [ReCode Project](http://recodeproject.com/)
+### ReCode Project
 
-The ReCode Project is a community-driven effort to preserve computer art by translating it into a modern programming language (Processing). Every translated work will be available to the public to learn from, share, and build on.
+The [ReCode Project](http://recodeproject.com/) is a community-driven effort to preserve computer art by translating it into a modern programming language (Processing). Every translated work will be available to the public to learn from, share, and build on.
 
 The project's main goals are:
-+ Bring pioneering works of computational art back into circulation.
-+ Offer a learning resource to contemporary practitioners and educators.
-+ Create an active community.
+1 Bring pioneering works of computational art back into circulation.
+2 Offer a learning resource to contemporary practitioners and educators.
+3 Create an active community.
 
 
 * [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
