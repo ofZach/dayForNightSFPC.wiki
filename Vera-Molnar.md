@@ -2,6 +2,10 @@
 
 "My work always emerges from, and consists of the simplest geometrical shapes ... I like the formal strictness and frugality of geometry, I like the rational purity of mathematics." - Vera Molnar 
 
+### Short Bio 
+Vera Molnar is a traditionally trained French artist who in 1968 began working with computers. She's known for her line work and experimentation with pen plotters. She is considered a pioneer of computer and algorithmic arts.
+
+Back in the 1960s she co-founded several artist research groups. One in particular was GRAV (Groupe de Recherche d’Art Visuel), a group of eleven opto-kinetic artists. Their art practice focused on using computers to create kinetic art, which contains movement perceivable by the viewer sometimes using different angels to provide different perception.
 
 ### Bio 
 Vera Molnar is a Hungarian born artist currently residing in France. She was trained in the traditional arts and studied art history and aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic works. She's known for her line work and experimentation with pen plotters. Her works focus on the breakup of repeating units, often expressed as a series of increasingly fractured images. She is considered a pioneer of computer and algorithmic arts, 
