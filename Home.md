@@ -5,9 +5,9 @@ To the "SFPC / re-coded" wiki! Here you'll find all you need to know about the a
 Submission deadline --> Tues. Dec 8th (12/8/15) 
 
 ### "re-coded" Project Summary  
-Inspired by the work of pioneering digital artists and the 'ReCode Project', a crowd-sourced project recreating those artists original artworks using new tools, the School For Poetic Computation (SFPC) presents the 're-coded' project.
+Inspired by the work of pioneering digital artists and the 'ReCode Project', a crowd-sourced platform seeking recreations of early digital works using new tools, the School For Poetic Computation (SFPC) presents the 're-coded' project.
 
-By investigating the works of pioneering code artists, SFPC students and alumni learn from these innovators by recreating and interpreting their works. For the installation at Day For Night we are presenting side-by-side the re-interpreted art next to the code that is drawing it out. As the art changes you'll see in real time the variations in the code that cause these changes.
+By investigating the works of pioneering code artists, SFPC students and alumni learn from these innovators by recreating and interpreting their works. For the installation at Day For Night we are presenting side-by-side the re-interpreted art next to the code that creates it. As the art animates you'll see in real time the variations in the code that cause these changes.
 
 ### Project Guidelines: 
 The coded works should follow these guidelines:
