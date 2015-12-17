@@ -11,17 +11,8 @@ Back in the 1960s she co-founded several artist research groups. One in particul
 On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in Paris where they invited passing participants to involve themselves in various kinetic activities such as having them walk on uneven blocks of wood and/or experience a distorted world by wearing elaborate distorting spectacles.
 
 
-
-* [Wikipedia](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r)
-* [Artist's Personal Site](http://www.veramolnar.com/)
-* [GRAV - Groupe de Recherche d’Art Visuel](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%E2%80%99Art_Visuel)
-
-
-
 ### Quotes
 "This may sound paradoxical, but the machine, which is thought to be cold and inhuman, can help to realize what is most subjective, unattainable, and profound in a human being." - Vera Molnar (Toward Aesthetic Guidelines)"
-
-
 
 
 ### Links 
@@ -40,16 +31,15 @@ galleries
 
 
 * http://dam.org/archive/molnar/index.htm http://www.seniorandshopmaker.com/artists/vera-molnar/ 
-
-
 * [Vera Molnar on Artsy ](https://www.artsy.net/artist/vera-molnar-1 )
-
 * [[DAM] // Artists // Phase One // Vera Molnar // Artworks / Bodies of Work](http://dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work )The artworks are merged into 10 bodies of work: series or works grouped by their date of origin.
-
 * [Vera Molnar: 144 Trapézes](
 http://www.dam.org/artists/phase-one/vera-molnar/artworks-bodies-of-work/144-trap-zes )
-
 * http://www.siggraph.org/artdesign/gallery/S98/pione/pione3/molnar.html
+* [Wikipedia](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r)
+* [Artist's Personal Site](http://www.veramolnar.com/)
+* [GRAV - Groupe de Recherche d’Art Visuel](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%E2%80%99Art_Visuel)
+
 
 TOWARD AESTHETIC GUIDELINES FOR PAINTINGS WITH THE AID OF A COMPUTER 
 Notes on process in an artist's statement from 1975 // articles by Vera Molnar
