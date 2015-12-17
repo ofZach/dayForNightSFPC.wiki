@@ -2,6 +2,7 @@
 
 ### Bio 
 Born in Boston, MA Murial Cooper was a pioneering book designer, digital designer, researcher, and educator. She was the longtime art director of the MIT Press, moved on to become founder of MIT's Visible Language Workshop, and later became a co-founder of the MIT Media Lab. In 2007, a New York Times article called her "the design heroine you've probably never heard of".
+
 She designed covers for more than five hundred books, over one hundred of which have won design awards, and she was the second recipient of the American Institute of Graphic Design leadership award. Although she never learned to program computers, she could see the design possibilities opened up by the technology, and worked closely with programmers and engineers to experiment with new concepts in the presentation of complex information.
 
 Muriel Cooper // (1925 - 1994) // Born in Boston, MA
