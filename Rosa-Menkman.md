@@ -1,5 +1,9 @@
 ![Rosa Portrait](https://upload.wikimedia.org/wikipedia/commons/7/71/Rosa_Menkman_before_GLITCH_Radioshow_in_Chicago.jpg)
 
+
+"what works for me is late nights and a glass of wine. And learning not to be afraid to break something." RM
+
+
 ### Bio
 Rosa Menkman is a Dutch artist, theorist, and curator. She studied at the University of Amsterdam, and is a trailblazer in the Glitch video scene. She focuses on visual artifacts created by accidents in both analogue and digital media. Her work results from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. 
 
@@ -8,8 +12,6 @@ One important moment in her personal 'glitch-history' was visiting the exhibitio
 
 
 ## Quotes
-
-"what works for me is late nights and a glass of wine. And learning not to be afraid to break something." RM
 
 "Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning." RM
 
@@ -32,6 +34,7 @@ excerpt from interview with DINCA
 * [Lunar Storm](https://vimeo.com/81799118)
 * [Solo show at Transfer Gallery (2015)](transfergallery.com/2015/03/ird-rosa-menkman/)
 ![Rosa Portrait](http://media.rhizome.org/blog/8417/rosa-menkman_1.jpeg)
+* Solo show at Transfer Gallery (2015):  ‘INSTITUTIONS OF RESOLUTION DISPUTES [IRD]’,
 
 
 ## Publications
