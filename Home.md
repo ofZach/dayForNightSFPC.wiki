@@ -39,8 +39,7 @@ The project's main goals are:
 2. Offer a learning resource to contemporary practitioners and educators.  
 3. Create an active community.
 
-
-* [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
+http://recodeproject.com/ | twitter: @ReCodeProject | email: info@recodeproject.com
 
 * [SFPC](http://sfpc.io/)
 
@@ -51,3 +50,4 @@ Our motto is: more poetry, less demo
 web: sfpc.io | twitter: @sfpc | ig: sfpc_nyc | email: info@sfpc.io
 
 * [Day for Night Festival](http://www.dayfornight.io/)
+* [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
