@@ -1,3 +1,4 @@
+![Rosa Portrait](https://upload.wikimedia.org/wikipedia/commons/7/71/Rosa_Menkman_before_GLITCH_Radioshow_in_Chicago.jpg)
 ![Rosa Portrait](http://media.rhizome.org/blog/8417/rosa-menkman_1.jpeg)
 
 "Glitches are a wonderful interruption that shifts an object away from its ordinary form and discourse, towards the ruins of destroyed meaning."
