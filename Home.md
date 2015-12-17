@@ -36,8 +36,8 @@ The ReCode Project is a community-driven effort to preserve computer art by tran
 
 The project's main goals are:
 * 1. Bring pioneering works of computational art back into circulation.
-*2. Offer a learning resource to contemporary practicioners and educators.
-*3. Create an active community.
+* 2. Offer a learning resource to contemporary practitioners and educators.
+* 3. Create an active community.
 
 
 * [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
