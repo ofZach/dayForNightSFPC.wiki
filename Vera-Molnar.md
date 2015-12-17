@@ -4,7 +4,7 @@
 
 
 ### Bio 
-Vera Molnar is a Hungarian born artist currently residing in France. Trained in traditional arts, she studied art history and aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic art. Her works focus on the breakup of repeating units, often expressed as a series of increasingly fractured images. A pioneer of Computer and Algorithmic arts, she's known for her line work and experimentation with pen plotters. 
+Vera Molnar is a Hungarian born artist currently residing in France. Trained in the traditional arts, she studied art history and aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic works. A pioneer of Computer and Algorithmic arts, she's known for her line work and experimentation with pen plotters. Her works focus on the breakup of repeating units, often expressed as a series of increasingly fractured images.
 
 Back in the 1960s she co-founded several artist research groups. One in particular was GRAV (Groupe de Recherche d’Art Visuel), a group of eleven opto-kinetic artists. They investigated collaborative approaches to mechanical and kinetic works, focusing on art and computing. They achieved optical effects by using various types of artificial light and mechanical movement.
 
