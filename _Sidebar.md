@@ -5,3 +5,4 @@
   * [[Muriel Cooper|Muriel-Cooper]]
   * [[Rosa Menkman|Rosa-Menkman]]
   * [[Vera Molnar|Vera-Molnar]]
+* Thanks [to these folks](https://github.com/ofZach/dayForNightSFPC/wiki/Thanks-To-These-Folks)
