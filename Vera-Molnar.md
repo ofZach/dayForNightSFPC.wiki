@@ -1,5 +1,7 @@
 ![](http://36.media.tumblr.com/b1a3054e02ca0107d92a050c5964e8f5/tumblr_nvqujwSS3G1reahpmo1_500.jpg)
 
+"My work always emerges from, and consists of the simplest geometrical shapes ... I like the formal strictness and frugality of geometry, I like the rational purity of mathematics." - Vera Molnar 
+
 
 ### Bio 
 Vera Molnar is a Hungarian born artist currently residing in France. She studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and creating algorithmic art. Considered a pioneer of Computer and Algorithmic arts, she's well recognized for her line work and experimentation with pen plotters.
@@ -9,12 +11,16 @@ Back in the 1960s she co-founded several artist research groups. One in particul
 On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in Paris where they invited passing participants to involve themselves in various kinetic activities such as having them walk on uneven blocks of wood and/or experience a distorted world by wearing elaborate distorting spectacles.
 
 
-
+"This may sound paradoxical, but the machine, which is thought to be cold and inhuman, can help to realize what is most subjective, unattainable, and profound in a human being." - Vera Molnar (Toward Aesthetic Guidelines)"
 
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r)
 * [Artist's Personal Site](http://www.veramolnar.com/)
 * [GRAV - Groupe de Recherche d’Art Visuel](https://en.wikipedia.org/wiki/Groupe_de_Recherche_d%E2%80%99Art_Visuel)
+
+
+
+
 
 ### Links 
 
