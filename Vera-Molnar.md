@@ -15,6 +15,8 @@ On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in P
 "This may sound paradoxical, but the machine, which is thought to be cold and inhuman, can help to realize what is most subjective, unattainable, and profound in a human being." - Vera Molnar (Toward Aesthetic Guidelines)"
 
 
+"I do what I like, and I don't do what I don't like. If I want to paint pink, I'll paint in pink. If I want to go back to black, I'll do that. [...] My real audience was François, [her husband]. I was always nervous when I showed him my work and asked him “This is my new work, do you like it?”, and he would always reply that it was better the week before. But it was like a game between us. [...]" VERA MOLNAR /// METROPOLIS /// ARTE /// 1996
+
 ### Links 
 
 • [VERA MOLNAR // "LR WAYS" /// 1991](https://youtu.be/kbsGh3fq1uc?t=88 (in German))
@@ -26,6 +28,7 @@ On April 19, 1966 GRAV created Une Journée dans la rue (Day in the Street) in P
 
 • VERA MOLNAR /// METROPOLIS /// ARTE /// 1996
 (French). More 4x4 grids at 2:58. translation: "I do what I like, and I don't do what I don't like. If I want to paint pink, I'll paint in pink. If I want to go back to black, I'll do that. [...] My real audience was François, [her husband]. I was always nervous when I showed him my work and asked him “This is my new work, do you like it?”, and he would always reply that it was better the week before. But it was like a game between us. [...]"
+
 images https://www.pinterest.com/search/?q=vera+molnar
 galleries
 
