@@ -6,7 +6,7 @@
 ### Bio
 Rosa Menkman is a Dutch artist, theorist, and curator. She studied at the University of Amsterdam, and focuses on visual artifacts created by accidents in both analogue and digital media. A trailblazer in the Glitch video scene, her work results from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. 
 
-One important moment in her personal 'glitch-history' was visiting the exhibition “World Wide Wrong” by the art collective Jodi (Amsterdam, NIMK, 2005). Originally a commercial photographer, it was a “paradigm-shifting” encounter that would later become the focus of her future studies and work. Since 2007 Menkman performs worldwide with her (audio)visual work. In 2011 Menkman released the ‘The Glitch Moment/um’ with the Institute of Network Cultures. 
+One important moment in her personal 'glitch-history' was visiting the exhibition “World Wide Wrong” by the art collective Jodi (Amsterdam, NIMK, 2005). Originally a commercial photographer, it was a “paradigm-shifting” encounter that would later become the focus of her studies and work. Since 2007 Menkman performs worldwide with her (audio)visual work. In 2011 Menkman released the ‘The Glitch Moment/um’ with the Institute of Network Cultures. 
 
 
 
