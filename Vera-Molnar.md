@@ -2,7 +2,7 @@
 
 
 ### Bio 
-Vera Molnar is a Hungarian born artist currently residing in France. She originally studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers, where she began making algorithmic art. 
+Vera Molnar is a Hungarian born artist currently residing in France. She studied Art History and Aesthetics at the Budapest College of Fine Arts. In 1968 she began working with computers and began making algorithmic art. 
 
 A pioneer of computer arts, she co-founded several artist research groups in the 1960s. One particular group, GRAV, investigated collaborative approaches to mechanical and kinetic works, focusing on art and computing. Her delicate line work and experimentation with pen plotters continues to inspire. In 2005 she received the DAM Digital Arts award for her life's work.  
 
