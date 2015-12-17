@@ -1,3 +1,17 @@
+# Special Thanks to
+Andy Dayton  
+Becca Moore  
+Brian Solon  
+Chris Anderson  
+Lauren Gardner  
+Michael Simpson  
+Roy Macdonald  
+Taeyoon Choi  
+Yeseul Song  
+Zach Liberman  
+and the staff at Day For Night!
+
+# re-coders
 [Rachel Rose Ulgado]()  
 [Thomas Neveling](http://www.art2pano.de/)  
 [Quin Kennedy](instagram.com/quinkennedy/)  
