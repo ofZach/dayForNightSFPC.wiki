@@ -9,6 +9,8 @@ Roy Macdonald
 Taeyoon Choi  
 Yeseul Song  
 Zach Liberman  
+Alex Czetwertynski
+Stephanie Land
 and the staff at Day For Night!
 
 # re-code coders
