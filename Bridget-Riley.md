@@ -6,7 +6,7 @@
 
 London-based artist Bridget Riley studied art at Goldsmiths College (1949–52) and graduated with a BA from The Royal College of Art (1952–55). She worked at J. Walter Thompson advertising agency as an illustrator.
 
-In the winter of 1958 she saw an exhibition of Jackson Pollock which was to have a major impact on her. Between 1958 and 1959 her work at the advertising agency showed her adoption of a style of painting based on the pointillist technique (a technique of painting in which small, distinct dots of color are applied in patterns to form an image). In 1960 she evolved a style in which she explored the dynamic potentialities of optical phenomena. These so-called 'Op-art' pieces, such as Fall (1963), produce a disorienting physical effect on the eye.
+In the Winter of 1958 she was heavily impacted by a Jackson Pollock exhibition. Between 1958 and 1959 her work at the advertising agency showed her adoption of a style of painting based on pointillism, a painting technique in which small, distinct dots of color are applied in patterns to form an image. in 1960 she developed a style in which she explored the dynamic potential of optical phenomena. These so-called 'Op-art' pieces, such as Fall (1963), produce a disorienting physical effect on the eye.  
 
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Bridget_Riley)
