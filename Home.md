@@ -55,6 +55,7 @@ sfpc.io | twitter: @sfpc | ig: sfpc_nyc | email: info@sfpc.io
 Here are tools we used for rebuilding works. They're free, opensource, and have encouraging communities around them. Check them out:  
 * OpenFrameworks: http://openframeworks.cc/  
 * Processing: https://processing.org/
+* p5js: http://p5js.org/
 
 ### Other Cool Things
 * [Day for Night Festival](http://www.dayfornight.io/)
