@@ -3,9 +3,9 @@
 "What works for me is late nights and a glass of wine. And learning not to be afraid to break something." RM
 
 ### Short Bio
-Rosa Menkman is a Dutch artist and Glitch trailblazer. Her work focuses on visual accidents caused by glitches, compressions, feedback and other forms of noise. Although these accidents may be perceived negatively, Menkman emphasizes their positive consequences: they facilitate important insight into the otherwise obscure world of media technology. 
+Rosa Menkman is an Amsterdam-based artist, theorist, and Glitch trailblazer. Her work focuses on visual accidents caused by glitches, compressions, feedback and other forms of noise. Although these accidents may be perceived negatively, Menkman emphasizes their positive consequences: they facilitate important insight into the otherwise obscure world of media technology.
 
-Originally a commercial photographer, Menkmen attended the the exhibition “World Wide Wrong” by the art collective Jodi (Amsterdam, NIMK, 2005). It was a “paradigm-shifting” encounter that became the focus of her studies and work. 
+Originally a commercial photographer, Menkmen attended the exhibition “World Wide Wrong” by the art collective Jodi (Amsterdam, NIMK, 2005). It was a “paradigm-shifting” encounter that became a central focus of her studies and major influence of her work.
 
 ### Bio
 Rosa Menkman is a Dutch artist, theorist, and curator. She studied at the University of Amsterdam, and focuses on visual artifacts created by accidents in both analogue and digital media. A trailblazer in the Glitch video scene, her work results from glitches, compressions, feedback and other forms of noise. Although many people perceive these accidents as negative, Menkman emphasizes their positive consequences: these artifacts facilitate an important insight into the otherwise obscure world of media resolutions. 
