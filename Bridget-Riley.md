@@ -13,6 +13,7 @@ In the Winter of 1958 she was heavily impacted by a Jackson Pollock exhibition. 
 * [Wikipedia](https://en.wikipedia.org/wiki/Bridget_Riley)
 * [Tate bio](http://www.tate.org.uk/art/artists/bridget-riley-1845)
 * [Venice Biennale bio](http://venicebiennale.britishcouncil.org/people/reference/bridget-riley)
+* [[The Responsive Eye](http://prostheticknowledge.tumblr.com/post/9958314699/the-responsive-eye-moma-op-art-exhibition)
 
 ### Quotes
 * _‘I try to organise a field of visual energy which accumulates until it reaches maximum tension’_, Riley said of 'Fall' (this work). 
