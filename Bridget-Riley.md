@@ -28,6 +28,7 @@ transcription:
 "rhythm and repetition are at the root of movement. they create a situation within which the most simple basic forms become visually active. by massing them and repeating them they become more fully present. reputation acts as a sort of amplifier for visual events which seen singularly would hardly be visible. but to make these basic forms release the full visual energy within them, they have to breathe, as it were, to open and close, or to tighten up and relax. a rhythm that is alive has to do with changing pace and feeling how the visual speed can expand and contract, sometimes go slower and sometimes go faster. the whole thing must live."
 
 ### Works
+* ![](http://41.media.tumblr.com/tumblr_lr7n8jqZUW1qav3uso1_1280.png)
 * [In the UK national collection](http://www.bbc.co.uk/arts/yourpaintings/artists/bridget-riley)
 * [At the MoMA](http://www.moma.org/collection/artists/4929)
 * [Movement in Squares (1961)](http://www.bbc.co.uk/arts/yourpaintings/paintings/movement-in-squares-64038) ![movementinsquares](https://hackpad-attachments.imgix.net/fallsfpc2015.hackpad.com_FHOHxwx6Hpy_p.471168_1447348489639_bridget_movement_squares.jpg?fit=max&w=882)
