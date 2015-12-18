@@ -43,6 +43,6 @@ Oleg Pashkovsky
 Marcelo Armendáriz  
 Jan Vantomme  
 Reed Tothong  
-Anastasis Germanidis
-João Freire
+Anastasis Germanidis  
+João Freire  
 [Catarina Lee](http://cargocollective.com/catarinalee)
