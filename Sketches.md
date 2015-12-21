@@ -1,3 +1,5 @@
+These are sketches that appeared in the 2015 _Day for Night_ festival in Houston, Texas.
+
 ![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)
 
 [CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
