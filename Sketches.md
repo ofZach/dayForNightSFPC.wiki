@@ -1,1 +1,1 @@
-![CooperBauhaus](CooperBauhaus_code.png) ![CooperBauhaus](CooperBauhaus_scene.png)
+![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png) ![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_code.png)
