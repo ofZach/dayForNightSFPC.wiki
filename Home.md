@@ -1,6 +1,5 @@
-### Welcome 
-To the "SFPC / re-coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project! 
-
+### Welcome to the "SFPC / re-coded" wiki! 
+Here you'll find all you need to know about the artists and how to contribute to the project! 
 
 Although our submission deadline for the [Day For Night](dayfornight.io) festival has ended (12/8/15), feel free to contribute a sketch 
 
