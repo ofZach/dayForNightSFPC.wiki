@@ -1,24 +1,24 @@
 These are sketches that appeared in the 2015 _Day for Night_ festival in Houston, Texas.
 
-'CooperBauhaus' by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
+'CooperBauhaus' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
 ![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)
 
-'RileyArcsRoy' by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)
+'RileyArcsRoy' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)
 ![RileyArcsRoy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RileyArcsRoy_scene.png)  
 
-'rachelScene' by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)
+'rachelScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)
 ![rachelScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png)
 
-'rodrigoBelfort' by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)
+'rodrigoBelfort' inspired by [The Belfort Group](http://recodeproject.com/translation/rodrigo-carvalho-untitled7-experimental-untitled-7-belfort-group) and re-coded by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)
 ![rodrigoBelfort](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rodrigoBelfort_scene.png)
 
+'Cooper3dText' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and recoded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/Cooper3dText)
 ![Cooper3dText](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/Cooper3dText_scene.png)
 
-[Cooper3dText](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/Cooper3dText)
 
+'chrisVeraInterruptions' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and recoded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisVeraInterruptions)
 ![chrisVeraInterruptions](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisVeraInterruptions_scene.png)
 
-[chrisVeraInterruptions](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisVeraInterruptions)
 
 ![johnWhitneyShader02](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader02_scene.png)
 
