@@ -1,172 +1,173 @@
 These are sketches that appeared in the 2015 _Day for Night_ festival in Houston, Texas.
 
 
-'CooperBauhaus' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
+'CooperBauhaus' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)  
 ![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)
 
 
-'RileyArcsRoy' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)
+'RileyArcsRoy' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)  
 ![RileyArcsRoy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RileyArcsRoy_scene.png)  
 
 
-'rachelScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)
+'rachelScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)  
 ![rachelScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png)
 
 
-'rodrigoBelfort' inspired by [The Belfort Group](http://recodeproject.com/translation/rodrigo-carvalho-untitled7-experimental-untitled-7-belfort-group) and re-coded by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)
+'rodrigoBelfort' inspired by [The Belfort Group](http://recodeproject.com/translation/rodrigo-carvalho-untitled7-experimental-untitled-7-belfort-group) and re-coded by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)  
 ![rodrigoBelfort](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rodrigoBelfort_scene.png)
 
 
-'Cooper3dText' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/Cooper3dText)
+'Cooper3dText' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/Cooper3dText)  
 ![Cooper3dText](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/Cooper3dText_scene.png)
 
 
-'chrisVeraInterruptions' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisVeraInterruptions)
+'chrisVeraInterruptions' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisVeraInterruptions)  
 ![chrisVeraInterruptions](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisVeraInterruptions_scene.png)
 
 
-'johnWhitneyShader02' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader02)
+'johnWhitneyShader02' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader02)  
 ![johnWhitneyShader02](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader02_scene.png)
 
 
-'chrisRileyCascando' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisRileyCascando)
+'chrisRileyCascando' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisRileyCascando)  
 ![chrisRileyCascando](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisRileyCascando_scene.png)
 
 
-'memoAktenScene' inspired by [Memo Atkin](http://www.memo.tv/category/work/by-type/) and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/memoAktenScene)
+'memoAktenScene' inspired by [Memo Atkin](http://www.memo.tv/category/work/by-type/) and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/memoAktenScene)  
 ![memoAktenScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/memoAktenScene_scene.png)
 
 
-'submotionOrchestraScene' inspired by Submotion Orchestra and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/submotionOrchestraScene)
+'submotionOrchestraScene' inspired by Submotion Orchestra and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/submotionOrchestraScene)  
 ![submotionOrchestraScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/submotionOrchestraScene_scene.png)
 
 
-'RoyWhitney1' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RoyWhitney1)
+'RoyWhitney1' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RoyWhitney1)  
 ![RoyWhitney1](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RoyWhitney1_scene.png)
 
 
-'veraFscene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Becca Moore](http://beccadmoore.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraFscene)
+'veraFscene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Becca Moore](http://beccadmoore.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraFscene)  
 ![veraFscene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraFscene_scene.png)
 
 
-'robbyMolnarScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyMolnarScene)
+'robbyMolnarScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyMolnarScene)  
 ![robbyMolnarScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyMolnarScene_scene.png)
 
 
-'veraAnimatedScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Sara Howorka](http://sarahhoworka.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraAnimatedScene)
+'veraAnimatedScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Sara Howorka](http://sarahhoworka.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraAnimatedScene)  
 ![veraAnimatedScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraAnimatedScene_scene.png)
 
 
-'robbyRileyScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyRileyScene)
+'robbyRileyScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyRileyScene)  
 ![robbyRileyScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyRileyScene_scene.png)
 
 
-'robbyMenkmanScene' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyMenkmanScene)
+'robbyMenkmanScene' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyMenkmanScene)  
 ![robbyMenkmanScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyMenkmanScene_scene.png)
 
 
-'johnWhitneyShader01' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader01)
+'johnWhitneyShader01' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader01)  
 ![johnWhitneyShader01](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader01_scene.png)
 
 
-'anastasisRileyScene' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Anastasis Germanidis](http://agermanidis.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/anastasisRileyScene)
+'anastasisRileyScene' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Anastasis Germanidis](http://agermanidis.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/anastasisRileyScene)  
 ![anastasisRileyScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/anastasisRileyScene_scene.png)
 
 
-'loloWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloWhitney)
+'loloWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloWhitney)  
 ![loloWhitney](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloWhitney_scene.png)
 
 
-'loloVera' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera)
+'loloVera' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera)  
 ![loloVera](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloVera_scene.png)
 
 
-'andyMenkmanJpg' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanJpg)
+'andyMenkmanJpg' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanJpg)  
 ![andyMenkmanJpg](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/andyMenkmanJpg_scene.png)
 
 
-'andyMenkmanPng' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanPng)
+'andyMenkmanPng' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanPng)  
 ![andyMenkmanPng](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/andyMenkmanPng_scene.png)
 
 
-'manfredMohrP196A' inspired by [Manfred Mohr](http://www.emohr.com/) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/manfredMohrP196A)
+'manfredMohrP196A' inspired by [Manfred Mohr](http://www.emohr.com/) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/manfredMohrP196A)  
 ![manfredMohrP196A](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/manfredMohrP196A_scene.png)
 
 
-'veraMolnarTrapezium' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraMolnarTrapezium)
+'veraMolnarTrapezium' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraMolnarTrapezium)  
 ![veraMolnarTrapezium](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraMolnarTrapezium_scene.png)
 
 
-'loloVera2' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera2)
+'loloVera2' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera2)  
 ![loloVera2](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloVera2_scene.png)
 
 
-'cantusFirmusRiley' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Reed Tothong](http://firmread.me/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/cantusFirmusRiley)
+'cantusFirmusRiley' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Reed Tothong](http://firmread.me/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/cantusFirmusRiley)  
 ![cantusFirmusRiley](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/cantusFirmusRiley_scene.png)
 
 
-'aaronMarcusHieroglyphB' inspired by [Aaron Marcus](https://en.wikipedia.org/wiki/Aaron_Marcus) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/aaronMarcusHieroglyphB)
+'aaronMarcusHieroglyphB' inspired by [Aaron Marcus](https://en.wikipedia.org/wiki/Aaron_Marcus) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/aaronMarcusHieroglyphB)  
 ![aaronMarcusHieroglyphB](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/aaronMarcusHieroglyphB_scene.png)
 
 
-'alexLissamojiWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Alex Tolar](http://streiten.org/), [code] (https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/alexLissamojiWhitney)
+'alexLissamojiWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Alex Tolar](http://streiten.org/), [code] (https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/alexLissamojiWhitney)  
 ![alexLissamojiWhitney](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/alexLissamojiWhitney_scene.png)
 
 
-'yosukeVeraSansTitre' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeVeraSansTitre)
+'yosukeVeraSansTitre' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeVeraSansTitre)  
 ![yosukeVeraSansTitre](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yosukeVeraSansTitre_scene.png)
 
 
-'yeseulMenkmanInstitution' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulMenkmanInstitution)
+'yeseulMenkmanInstitution' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulMenkmanInstitution)  
 ![yeseulMenkmanInstitution](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulMenkmanInstitution_scene.png)
 
 
-'yeseulCooperMessages' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulCooperMessages)![yeseulCooperMessages](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulCooperMessages_scene.png)
+'yeseulCooperMessages' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulCooperMessages)  
+![yeseulCooperMessages](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulCooperMessages_scene.png)
 
 
-'yeseulWhitneyScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulWhitneyScene)
+'yeseulWhitneyScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulWhitneyScene)  
 ![yeseulWhitneyScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulWhitneyScene_scene.png)
 
 
-'yeseulRileyBrokencircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulRileyBrokencircle)
+'yeseulRileyBrokencircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulRileyBrokencircle)  
 ![yeseulRileyBrokencircle](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulRileyBrokencircle_scene.png)
 
 
-'yosukeJohnWhitneyMatrix' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeJohnWhitneyMatrix)
+'yosukeJohnWhitneyMatrix' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeJohnWhitneyMatrix)  
 ![yosukeJohnWhitneyMatrix](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yosukeJohnWhitneyMatrix_scene.png)
 
 -----
-'mgsCooperSymbols' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsCooperSymbols)
+'mgsCooperSymbols' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsCooperSymbols)  
 ![mgsCooperSymbols](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsCooperSymbols_scene.png)
 
 
-'mgsRileyDiamonds' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyDiamonds)
+'mgsRileyDiamonds' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyDiamonds)  
 ![mgsRileyDiamonds](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsRileyDiamonds_scene.png)
 
 
-'mgsRileyEllipsesAndSquares' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyEllipsesAndSquares)
+'mgsRileyEllipsesAndSquares' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyEllipsesAndSquares)  
 ![mgsRileyEllipsesAndSquares](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsRileyEllipsesAndSquares_scene.png)
 
 
-'mgsVeraMolnarLineStudy' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsVeraMolnarLineStudy)
+'mgsVeraMolnarLineStudy' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsVeraMolnarLineStudy)  
 ![mgsVeraMolnarLineStudy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsVeraMolnarLineStudy_scene.png)
 
 
-'mgsMaedaTimePainter' (https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsMaedaTimePainter)
+'mgsMaedaTimePainter' inspired by [John Maeda](http://www.maedastudio.com/index.php) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsMaedaTimePainter)  
 ![mgsMaedaTimePainter](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsMaedaTimePainter_scene.png)
 
 
-'mgsRileyDescending' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyDescending)
+'mgsRileyDescending' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyDescending)  
 ![mgsRileyDescending](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsRileyDescending_scene.png)
 
 
-'olegVeraV' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Oleg Pashkovsky](http://www.pshkvsky.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/olegVeraV)
+'olegVeraV' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Oleg Pashkovsky](http://www.pshkvsky.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/olegVeraV)  
 ![olegVeraV](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/olegVeraV_scene.png)
 
 
-'sarahgpRileyCircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Sarah Groff-Palermo](http://sarahgp.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/sarahgpRileyCircle)
+'sarahgpRileyCircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Sarah Groff-Palermo](http://sarahgp.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/sarahgpRileyCircle)  
 ![sarahgpRileyCircle](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/sarahgpRileyCircle_scene.png)
 
 
-'mwalczykVeraSquares' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Mike Walczyk](http://www.michaelwalczyk.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mwalczykVeraSquares)
+'mwalczykVeraSquares' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Mike Walczyk](http://www.michaelwalczyk.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mwalczykVeraSquares)  
 ![mwalczykVeraSquares](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mwalczykVeraSquares_scene.png)
