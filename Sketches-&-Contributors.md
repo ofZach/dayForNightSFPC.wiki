@@ -1,19 +1,16 @@
 These are sketches that appeared in the 2015 _Day for Night_ festival in Houston, Texas.
 
+'CooperBauhaus' by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
 ![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)
-
-[CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
 
 'RileyArcsRoy' by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)
 ![RileyArcsRoy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RileyArcsRoy_scene.png)  
 
+'rachelScene' by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)
 ![rachelScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png)
 
-[rachelScene](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)
-
+'rodrigoBelfort' by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)
 ![rodrigoBelfort](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rodrigoBelfort_scene.png)
-
-[rodrigoBelfort](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)
 
 ![Cooper3dText](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/Cooper3dText_scene.png)
 
