@@ -2,7 +2,7 @@
 To the "SFPC / re-coded" wiki! Here you'll find all you need to know about the artists and how to contribute to the project! 
 
 
-Submission deadline --> Tues. Dec 8th (12/8/15) 
+Although our submission deadline for the [Day For Night](dayfornight.io) festival has ended (12/8/15), feel free to contribute a sketch 
 
 ### "re-coded" Project Summary  
 Inspired by the work of pioneering digital artists and the 'ReCode Project', a crowd-sourced platform seeking recreations of early digital works using new tools, the School For Poetic Computation (SFPC) presents the 're-coded' project.
@@ -58,5 +58,4 @@ Here are tools we used for rebuilding works. They're free, opensource, and have 
 * p5.js: http://p5js.org/
 
 ### Other Cool Things
-* [Day for Night Festival](http://www.dayfornight.io/)
-* [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/)for inspiration
+* [Pinterest Board ](https://www.pinterest.com/andyinabox/sfpc-re-coded-day-for-night/) of artist's images for inspiration
