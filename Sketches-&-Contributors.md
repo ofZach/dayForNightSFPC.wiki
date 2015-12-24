@@ -4,9 +4,8 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 [CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)
 
+'RileyArcsRoy' by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)
 ![RileyArcsRoy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RileyArcsRoy_scene.png)  
-
-'RileyArcsRoy' by: [Roy Macdonald](http://roymacdonald.github.io/) [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)
 
 ![rachelScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png)
 
