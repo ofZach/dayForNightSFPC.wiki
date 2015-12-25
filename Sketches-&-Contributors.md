@@ -123,7 +123,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'yeseulMenkmanInstitution' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulMenkmanInstitution)  
-![yeseulMenkmanInstitution](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulMenkmanInstitution_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulMenkmanInstitution_scene.png"></td>
+        <td width="50%"><img src="https://c2.staticflickr.com/6/5748/23787744921_1e70394861_b.jpg"></td>
+    </tr>
+</table>
 
 
 'yeseulCooperMessages' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulCooperMessages)  
