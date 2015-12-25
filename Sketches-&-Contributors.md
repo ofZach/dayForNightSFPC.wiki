@@ -126,7 +126,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulMenkmanInstitution_scene.png"></td>
-        <td width="50%"><img src="https://c2.staticflickr.com/6/5748/23787744921_1e70394861_b.jpg"></td>
+        <td width="50%"><a href="https://flic.kr/p/Cf3pP8" target="_new"><img src="https://c2.staticflickr.com/6/5748/23787744921_1e70394861_b.jpg"></a></td>
     </tr>
 </table>
 
