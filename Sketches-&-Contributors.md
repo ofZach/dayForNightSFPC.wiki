@@ -4,8 +4,8 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 'CooperBauhaus' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/CooperBauhaus)  
 <table>
     <tr valign="top">
-        <td width="50%">Box Plots<br>![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)</td>
-        <td width="50%">Bubble Chart<br>![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)</td>
+        <td width="50%">![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)</td>
+        <td width="50%">![CooperBauhaus](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png)</td>
     </tr>
 </table>
 
