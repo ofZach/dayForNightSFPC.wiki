@@ -44,7 +44,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'memoAktenScene' inspired by [Memo Atkin](http://www.memo.tv/category/work/by-type/) and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/memoAktenScene)  
-![memoAktenScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/memoAktenScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/memoAktenScene_scene.png"></td>
+        <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23574524660/in/album-72157662029511880/" target="_new" title="DSC_2277.jpg"><img src="https://farm6.staticflickr.com/5629/23574524660_d4933bb9e5_k.jpg" alt="DSC_2277.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+    </tr>
+</table>
 
 
 'submotionOrchestraScene' inspired by Submotion Orchestra and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/submotionOrchestraScene)  
