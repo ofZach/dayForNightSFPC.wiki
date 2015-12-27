@@ -176,7 +176,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'sarahgpRileyCircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Sarah Groff-Palermo](http://sarahgp.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/sarahgpRileyCircle)  
-![sarahgpRileyCircle](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/sarahgpRileyCircle_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/sarahgpRileyCircle_scene.png"></td>
+        <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23262038924/in/album-72157662029511880/" title="DSC_2458.jpg"><img src="https://farm6.staticflickr.com/5810/23262038924_669f6fbee9_k.jpg" alt="DSC_2458.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+    </tr>
+</table>
 
 
 'mwalczykVeraSquares' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Mike Walczyk](http://www.michaelwalczyk.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mwalczykVeraSquares)  
