@@ -35,7 +35,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'chrisRileyCascando' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisRileyCascando)  
-![chrisRileyCascando](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisRileyCascando_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisRileyCascando_scene.png"></td>
+        <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23870254635/in/album-72157662029511880/" title="DSC_2274.jpg" target="_new"><img src="https://farm1.staticflickr.com/620/23870254635_3a3d5b7357_k.jpg" alt="DSC_2274.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+    </tr>
+</table>
 
 
 'memoAktenScene' inspired by [Memo Atkin](http://www.memo.tv/category/work/by-type/) and re-coded by: [Motoi Shimizu](http://nuafk.jp/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/memoAktenScene)  
