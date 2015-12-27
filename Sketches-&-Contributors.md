@@ -5,7 +5,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/CooperBauhaus_scene.png"></td>
-        <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23807749071/" title="DSC_2460.jpg"><img src="https://farm1.staticflickr.com/664/23807749071_471420955c_k.jpg" width="2048" height="1362" alt="DSC_2460.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+        <td width="50%"><a href="https://www.flickr.com/photos/amdayton/23807749071/" title="DSC_2460.jpg"><img src="https://farm1.staticflickr.com/664/23807749071_471420955c_k.jpg" alt="DSC_2460.jpg"></a></td>
     </tr>
 </table>
 
