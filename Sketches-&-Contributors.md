@@ -71,7 +71,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'veraFscene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Becca Moore](http://beccadmoore.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraFscene)  
-![veraFscene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraFscene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraFscene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/KI4n7b1.gif?1"></td>
+    </tr>
+</table>
 
 
 'robbyMolnarScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyMolnarScene)  
