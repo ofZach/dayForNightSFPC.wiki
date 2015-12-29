@@ -8,10 +8,10 @@ Michael Simpson
 Roy Macdonald  
 Taeyoon Choi  
 Yeseul Song  
-Zach Liberman  
+Zach Lieberman  
 Alex Czetwertynski  
 Stephanie Land  
-and the staff at Day For Night!
+and the staff at Day for Night!
 
 # re-code coders
 [Anastasis Germanidis](http://agermanidis.com/) | [@agermanidis](https://twitter.com/agermanidis)  
@@ -30,20 +30,20 @@ Calvin Hu
 [Joan Perals Tresserra](joanperals.com)  
 João Freire   
 Josh Giesbrecht  
-[Marcelo Armendáriz](http://armdz.com/) | [@loloarmdz](https://twitter.com/loloarmdz/)  
-[Michael Simpson](http://mgs.nyc/) | [@ArtfulDeleuzian](https://twitter.com/ArtfulDeleuzian)  
-[Michael Walczyk](http://www.michaelwalczyk.com/) | [@MichaelWalczyk](https://twitter.com/MichaelWalczyk)  
-[Motoi Shimizu](http://nuafk.jp/) | [@motoishmz](https://twitter.com/motoishmz)  
-[Oleg Pashkovsky](http://www.pshkvsky.com/) | [@pshkvsky](https://twitter.com/pshkvsky)  
-[Quin Kennedy](instagram.com/quinkennedy/)  
-[Rachel Rose Ulgado](http://rroseu.github.io/) | [@rachelulgado](http://twitter.com/rachelulgado)  
+[Marcelo Armendáriz](http://armdz.com) | [@loloarmdz](https://twitter.com/loloarmdz)  
+[Michael Simpson](http://mgs.nyc) | [@ArtfulDeleuzian](https://twitter.com/ArtfulDeleuzian)  
+[Michael Walczyk](http://www.michaelwalczyk.com) | [@MichaelWalczyk](https://twitter.com/MichaelWalczyk)  
+[Motoi Shimizu](http://nuafk.jp) | [@motoishmz](https://twitter.com/motoishmz)  
+[Oleg Pashkovsky](http://www.pshkvsky.com) | [@pshkvsky](https://twitter.com/pshkvsky)  
+[Quin Kennedy](http://instagram.com/quinkennedy)  
+[Rachel Rose Ulgado](http://rroseu.github.io) | [@rachelulgado](http://twitter.com/rachelulgado)  
 [Reed Tothong](http://t.co/I1cVGjOEJd) | [@firmread](https://twitter.com/firmread)   
-[Robby Kraft](http://robbykraft.com/) | [@RobbyKraft](https://twitter.com/RobbyKraft)  
-[Rodrigo Carvalho](www.visiophone-lab.com)  
-[Roy Macdonald](http://roymacdonald.github.io/) | [@roy_macdonald](https://twitter.com/roy_macdonald)  
-[Sara Howorka](http://sarahhoworka.com/) | [@sarahhoworka](https://twitter.com/sarahhoworka/)  
-[Sarah Groff Palermo](http://www.sarahgp.com/) | [@superSGP](http://twitter.com/superSGP)  
-[Thomas Neveling](http://www.art2pano.de/)  
+[Robby Kraft](http://robbykraft.com) | [@RobbyKraft](https://twitter.com/RobbyKraft)  
+[Rodrigo Carvalho](http://www.visiophone-lab.com)  
+[Roy Macdonald](http://roymacdonald.github.io) | [@roy_macdonald](https://twitter.com/roy_macdonald)  
+[Sarah Howorka](http://sarahhoworka.com) | [@sarahhoworka](https://twitter.com/sarahhoworka)  
+[Sarah Groff Palermo](http://www.sarahgp.com) | [@superSGP](http://twitter.com/superSGP)  
+[Thomas Neveling](http://www.art2pano.de)  
 Tom Stephenson  
-[Yeseul Song](http://yeseul.com/) | [@pstplanet](https://twitter.com/pstplanet)  
-[Yosuke Sakai](http://yosuke-sakai.com/) | [@flush_11](https://twitter.com/flush_11)  
+[Yeseul Song](http://yeseul.com) | [@pstplanet](https://twitter.com/pstplanet)  
+[Yosuke Sakai](http://yosuke-sakai.com) | [@flush_11](https://twitter.com/flush_11)  
