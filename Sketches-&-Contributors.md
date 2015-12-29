@@ -104,7 +104,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'loloWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloWhitney)  
-![loloWhitney](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloWhitney_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloWhitney_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/3JjiTZk.gif"></td>
+    </tr>
+</table>
 
 
 'loloVera' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera)  
