@@ -126,7 +126,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'andyMenkmanPng' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanPng)  
-![andyMenkmanPng](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/andyMenkmanPng_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/andyMenkmanPng_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/QsMYfRN.gif"></td>
+    </tr>
+</table>
 
 
 'manfredMohrP196A' inspired by [Manfred Mohr](http://www.emohr.com/) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/manfredMohrP196A)  
