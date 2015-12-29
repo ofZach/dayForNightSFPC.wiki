@@ -211,7 +211,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsCooperSymbols_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/FlNCDER.gif?2"></td>
+        <td width="50%"><img src="http://i.imgur.com/0MLqyXy.gif"></td>
     </tr>
 </table>
 
