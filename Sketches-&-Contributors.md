@@ -204,7 +204,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'yosukeJohnWhitneyMatrix' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeJohnWhitneyMatrix)  
-![yosukeJohnWhitneyMatrix](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yosukeJohnWhitneyMatrix_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yosukeJohnWhitneyMatrix_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/hzFzmsB.gif"></td>
+    </tr>
+</table>
 
 
 'mgsCooperSymbols' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsCooperSymbols)  
