@@ -57,7 +57,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'RoyWhitney1' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RoyWhitney1)  
-![RoyWhitney1](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RoyWhitney1_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RoyWhitney1_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/Rp2mUwk.gif?1"></td>
+    </tr>
+</table>
 
 
 'veraFscene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Becca Moore](http://beccadmoore.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraFscene)  
