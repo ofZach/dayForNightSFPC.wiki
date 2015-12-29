@@ -134,7 +134,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'veraMolnarTrapezium' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraMolnarTrapezium)  
-![veraMolnarTrapezium](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraMolnarTrapezium_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraMolnarTrapezium_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/OHc49lD.gif"></td>
+    </tr>
+</table>
 
 
 'loloVera2' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera2)  
