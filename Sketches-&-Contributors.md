@@ -38,7 +38,11 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisRileyCascando_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/rBWVDc4.gif?1"></td>
+    </tr>
+    <tr valign="top">
         <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23870254635/in/album-72157662029511880/" title="DSC_2274.jpg" target="_new"><img src="https://farm1.staticflickr.com/620/23870254635_3a3d5b7357_k.jpg" alt="DSC_2274.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+        <td width="50%"></td>
     </tr>
 </table>
 
