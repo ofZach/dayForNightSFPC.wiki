@@ -155,7 +155,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'alexLissamojiWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Alex Tolar](http://streiten.org/), [code] (https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/alexLissamojiWhitney)  
-![alexLissamojiWhitney](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/alexLissamojiWhitney_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/alexLissamojiWhitney_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/xvQz7dq.gif"></td>
+    </tr>
+</table>
 
 
 'yosukeVeraSansTitre' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeVeraSansTitre)  
