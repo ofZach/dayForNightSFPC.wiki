@@ -1,12 +1,12 @@
-### Welcome to the SFPC "re-coded" wiki!
+### Welcome to the SFPC re-coded wiki!
  
 Here you'll find all you need to know about the artists and how to contribute to the project! 
 
-Although our submission deadline for the [Day For Night](dayfornight.io) festival has ended (12/8/15), feel free to contribute a sketch. 
+Although our submission deadline for the [Day for Night](http://dayfornight.io) festival has ended (12/8/15), feel free to contribute a sketch. 
 
-### "re-coded" Project Summary
+### re-coded &mdash; Project Summary
   
-Inspired by the work of pioneering digital artists and the [ReCode Project](http://recodeproject.com/), a crowd-sourced platform seeking recreations of early digital works using new tools, the School For Poetic Computation (SFPC) presents the 're-coded' project.
+Inspired by the work of pioneering digital artists and the _ReCode Project_, a crowd-sourced platform seeking recreations of early digital works using new tools, the School for Poetic Computation (SFPC) presents **re-coded**.
 
 By investigating the works of pioneering code artists, SFPC students and alumni learn from these innovators by recreating and interpreting their works. For the installation at Day for Night, we presented the re-interpreted art alongside the code that creates it. As the art animates, you see in real time the variations in the code that cause these changes.
 
@@ -18,7 +18,7 @@ The coded works should follow these guidelines:
 * Any works in Processing cannot include third-party libraries or anything beyond the built-in functionality of Processing’s environment. 
 * Include variables that can be changed interactively. In the end, these will end up as GUI sliders or something of that sort, but the details on the format for that are still being formed. Just know that a static, still piece is not enough. It has to change in some way. 
 * Your work will be credited on project’s webpage. Make sure to send us a link to your site. 
-* Submitting in oF? Follow the instructions on the [README](https://github.com/ofZach/dayForNightSFPC/blob/master/README.md). 
+* Submitting in oF? Follow the instructions on the [readme](https://github.com/ofZach/dayForNightSFPC/blob/master/README.md). 
 * Submitting in Processing or p5.js? Send it over to lauren@sfpc.io. 
 
 ### Project Details
