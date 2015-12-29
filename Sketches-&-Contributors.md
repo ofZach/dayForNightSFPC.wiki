@@ -147,7 +147,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'yeseulCooperMessages' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulCooperMessages)  
-![yeseulCooperMessages](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulCooperMessages_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulCooperMessages_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/w29E1xw.gif?1"></td>
+    </tr>
+</table>
 
 
 'yeseulWhitneyScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulWhitneyScene)  
