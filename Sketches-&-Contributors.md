@@ -239,7 +239,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'mgsMaedaTimePainter' inspired by [John Maeda](http://www.maedastudio.com/index.php) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsMaedaTimePainter)  
-![mgsMaedaTimePainter](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsMaedaTimePainter_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsMaedaTimePainter_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/0rCwslS.gif"></td>
+    </tr>
+</table>
 
 
 'mgsRileyDescending' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyDescending)  
