@@ -2,7 +2,7 @@
  
 Here you'll find all you need to know about the artists and how to contribute to the project! 
 
-Although our submission deadline for the [Day for Night](http://dayfornight.io) festival has ended (12/8/15), feel free to contribute a sketch. 
+_Although our submission deadline for the [Day for Night](http://dayfornight.io) festival has passed (12/8/15), feel free to contribute a sketch._ 
 
 ### re-coded &mdash; Project Summary
   
