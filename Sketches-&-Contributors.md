@@ -181,7 +181,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'yeseulWhitneyScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulWhitneyScene)  
-![yeseulWhitneyScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulWhitneyScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulWhitneyScene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/zYXFl8f.gif"></td>
+    </tr>
+</table>
 
 
 'yeseulRileyBrokencircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulRileyBrokencircle)  
