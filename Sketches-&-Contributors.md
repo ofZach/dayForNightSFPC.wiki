@@ -108,7 +108,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'loloVera' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera)  
-![loloVera](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloVera_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloVera_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/iqEuQFv.gif"></td>
+    </tr>
+</table>
 
 
 'andyMenkmanJpg' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanJpg)  
