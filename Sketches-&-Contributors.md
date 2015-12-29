@@ -181,7 +181,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsCooperSymbols_scene.png"></td>
-        <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23262038924/in/album-72157662029511880/" target="_new" title="DSC_2458.jpg"><img src="https://farm1.staticflickr.com/621/23574521800_7bf49787cd_k.jpg" alt="DSC_2458.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+        <td width="50%"><img src="http://i.imgur.com/MFTsGzW.gif?1"></td>
     </tr>
 </table>
 
