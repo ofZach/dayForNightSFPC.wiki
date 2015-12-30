@@ -262,7 +262,8 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'olegVeraV' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Oleg Pashkovsky](http://www.pshkvsky.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/olegVeraV)  
-![olegVeraV](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/olegVeraV_scene.png)
+![olegVeraV](http://i.imgur.com/JsC77jH.gif)
+
 
 
 'sarahgpRileyCircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Sarah Groff-Palermo](http://sarahgp.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/sarahgpRileyCircle)  
