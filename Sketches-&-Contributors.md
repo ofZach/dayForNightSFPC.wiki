@@ -281,4 +281,9 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'mwalczykVeraSquares' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Mike Walczyk](http://www.michaelwalczyk.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mwalczykVeraSquares)  
-![mwalczykVeraSquares](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mwalczykVeraSquares_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mwalczykVeraSquares_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/jQ8PuC5.gif"></td>
+    </tr>
+</table>
