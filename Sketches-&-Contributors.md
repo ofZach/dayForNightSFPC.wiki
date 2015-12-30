@@ -93,11 +93,21 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'robbyRileyScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyRileyScene)  
-![robbyRileyScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyRileyScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyRileyScene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/nogG1nb.gif"></td>
+    </tr>
+</table>
 
 
 'robbyMenkmanScene' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyMenkmanScene)  
-![robbyMenkmanScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyMenkmanScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/robbyMenkmanScene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/qSQSc3t.gif"></td>
+    </tr>
+</table>
 
 
 'johnWhitneyShader01' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader01)  
