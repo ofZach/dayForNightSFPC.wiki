@@ -15,7 +15,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'rachelScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)  
-![rachelScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/59h6yc8.gif"></td>
+    </tr>
+</table>
 
 
 'rodrigoBelfort' inspired by [The Belfort Group](http://recodeproject.com/translation/rodrigo-carvalho-untitled7-experimental-untitled-7-belfort-group) and re-coded by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)  
