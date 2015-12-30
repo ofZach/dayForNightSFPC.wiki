@@ -264,7 +264,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 'olegVeraV' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Oleg Pashkovsky](http://www.pshkvsky.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/olegVeraV)  
 <table>
     <tr valign="top">
-        <td width="50%"><img src="http://i.imgur.com/JsC77jH.gif"></td>
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/raw/master/docs/images/olegVeraV_scene.png"></td>
         <td width="50%"><img src="http://i.imgur.com/4KHteU3.gif"></td>
     </tr>
 </table>
