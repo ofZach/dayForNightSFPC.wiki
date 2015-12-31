@@ -114,7 +114,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'veraAnimatedScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Sara Howorka](http://sarahhoworka.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraAnimatedScene)  
-![veraAnimatedScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraAnimatedScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/veraAnimatedScene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/lPKZL9V.gif"></td>
+    </tr>
+</table>
 
 
 'robbyRileyScene' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Robby Kraft](http://robbykraft.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/robbyRileyScene)  
@@ -136,7 +141,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'johnWhitneyShader01' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader01)  
-![johnWhitneyShader01](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader01_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader01_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/9WoJJ9u.gif"></td>
+    </tr>
+</table>
 
 
 'anastasisRileyScene' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Anastasis Germanidis](http://agermanidis.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/anastasisRileyScene)  
@@ -162,7 +172,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'andyMenkmanJpg' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanJpg)  
-![andyMenkmanJpg](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/andyMenkmanJpg_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/andyMenkmanJpg_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/PET5urz.gif"></td>
+    </tr>
+</table>
 
 
 'andyMenkmanPng' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Andy Dayton](http://andydayton.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/andyMenkmanPng)  
@@ -214,14 +229,19 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'yosukeVeraSansTitre' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeVeraSansTitre)  
-![yosukeVeraSansTitre](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yosukeVeraSansTitre_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yosukeVeraSansTitre_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/VXG0Aih.gif"></td>
+    </tr>
+</table>
 
 
 'yeseulMenkmanInstitution' inspired by [Rosa Menkman](https://github.com/ofZach/dayForNightSFPC/wiki/Rosa-Menkman) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulMenkmanInstitution)  
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulMenkmanInstitution_scene.png"></td>
-        <td width="50%"><a href="https://flic.kr/p/Cf3pP8" target="_new"><img src="https://c2.staticflickr.com/6/5748/23787744921_1e70394861_b.jpg"></a></td>
+        <td width="50%"><img src="http://i.imgur.com/g6KM48n.gif"></td>
     </tr>
 </table>
 
@@ -315,7 +335,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/sarahgpRileyCircle_scene.png"></td>
-        <td width="50%"><a data-flickr-embed="true"  href="https://www.flickr.com/photos/amdayton/23262038924/in/album-72157662029511880/" title="DSC_2458.jpg"><img src="https://farm6.staticflickr.com/5810/23262038924_669f6fbee9_k.jpg" alt="DSC_2458.jpg"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script></td>
+        <td width="50%"><img src="http://i.imgur.com/qVDzINk.gif"></td>
     </tr>
 </table>
 
