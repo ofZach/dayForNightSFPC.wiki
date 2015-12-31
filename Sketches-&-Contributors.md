@@ -335,7 +335,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'mgsVeraMolnarLineStudy' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsVeraMolnarLineStudy)  
-![mgsVeraMolnarLineStudy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsVeraMolnarLineStudy_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsVeraMolnarLineStudy_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/7PoeTJs.gif"></td>
+    </tr>
+</table>
 
 
 'mgsMaedaTimePainter' inspired by [John Maeda](http://www.maedastudio.com/index.php) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsMaedaTimePainter)  
