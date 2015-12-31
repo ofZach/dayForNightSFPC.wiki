@@ -222,7 +222,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'cantusFirmusRiley' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Reed Tothong](http://firmread.me/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/cantusFirmusRiley)  
-![cantusFirmusRiley](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/cantusFirmusRiley_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/cantusFirmusRiley_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/ykQaCrz.gif"></td>
+    </tr>
+</table>
 
 
 'aaronMarcusHieroglyphB' inspired by [Aaron Marcus](https://en.wikipedia.org/wiki/Aaron_Marcus) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/aaronMarcusHieroglyphB)  
@@ -280,7 +285,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'yeseulRileyBrokencircle' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Yeseul Song](http://yeseul.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yeseulRileyBrokencircle)  
-![yeseulRileyBrokencircle](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulRileyBrokencircle_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/yeseulRileyBrokencircle_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/JXJrjaU.gif"></td>
+    </tr>
+</table>
 
 
 'yosukeJohnWhitneyMatrix' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Yosuke Sakai](http://yosuke-sakai.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/yosukeJohnWhitneyMatrix)  
