@@ -11,7 +11,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'RileyArcsRoy' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/RileyArcsRoy)  
-![RileyArcsRoy](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RileyArcsRoy_scene.png)  
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/RileyArcsRoy_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/b4Xi9Jx.gif"></td>
+    </tr>
+</table>
 
 
 'rachelScene' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Rachel Rose Ulgado](https://www.behance.net/rachelulgado), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rachelScene)  
