@@ -158,7 +158,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/anastasisRileyScene_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/W3lrqeQ.gif"></td>
+        <td width="50%"><img src="http://i.imgur.com/0nsiLEn.gif"></td>
     </tr>
 </table>
 
@@ -218,7 +218,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'loloVera2' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloVera2)  
-![loloVera2](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloVera2_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/loloVera2_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/1XD4A1o.gif"></td>
+    </tr>
+</table>
 
 
 'cantusFirmusRiley' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Reed Tothong](http://firmread.me/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/cantusFirmusRiley)  
