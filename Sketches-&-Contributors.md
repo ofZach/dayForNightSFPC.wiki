@@ -23,25 +23,45 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rachelScene_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/59h6yc8.gif"></td>
+        <td width="50%"><img src="http://i.imgur.com/q0csHCm.gif"></td>
     </tr>
 </table>
 
 
 'rodrigoBelfort' inspired by [The Belfort Group](http://recodeproject.com/translation/rodrigo-carvalho-untitled7-experimental-untitled-7-belfort-group) and re-coded by: [Rodrigo Carvalho](www.visiophone-lab.com), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/rodrigoBelfort)  
-![rodrigoBelfort](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rodrigoBelfort_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rodrigoBelfort_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/yOcDEBw.gif"></td>
+    </tr>
+</table>
 
 
 'Cooper3dText' inspired by [Murial Cooper](https://github.com/ofZach/dayForNightSFPC/wiki/Muriel-Cooper) and re-coded by: [Roy Macdonald](http://roymacdonald.github.io/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/Cooper3dText)  
-![Cooper3dText](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/Cooper3dText_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/Cooper3dText_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/ObaFyv4.gif"></td>
+    </tr>
+</table>
 
 
 'chrisVeraInterruptions' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisVeraInterruptions)  
-![chrisVeraInterruptions](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisVeraInterruptions_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisVeraInterruptions_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/avOEogN.gif"></td>
+    </tr>
+</table>
 
 
 'johnWhitneyShader02' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/johnWhitneyShader02)  
-![johnWhitneyShader02](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader02_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader02_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/wg4tbNl.gif"></td>
+    </tr>
+</table>
 
 
 'chrisRileyCascando' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Chris Anderson](http://heyanderson.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/chrisRileyCascando)  
