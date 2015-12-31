@@ -50,7 +50,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/chrisVeraInterruptions_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/avOEogN.gif"></td>
+        <td width="50%"><img src="http://i.imgur.com/j8tGGnc.gif"></td>
     </tr>
 </table>
 
@@ -59,7 +59,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/johnWhitneyShader02_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/wg4tbNl.gif"></td>
+        <td width="50%"><img src="http://i.imgur.com/2WyESs3.gif"></td>
     </tr>
 </table>
 
@@ -150,7 +150,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'anastasisRileyScene' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Anastasis Germanidis](http://agermanidis.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/anastasisRileyScene)  
-![anastasisRileyScene](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/anastasisRileyScene_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/anastasisRileyScene_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/0nsiLEn.gifv"></td>
+    </tr>
+</table>
 
 
 'loloWhitney' inspired by [John & James Whitney](https://github.com/ofZach/dayForNightSFPC/wiki/John-%26-James-Whitney) and re-coded by: [Marcelo Armendáriz](http://armdz.com/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/loloWhitney)  
@@ -190,7 +195,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'manfredMohrP196A' inspired by [Manfred Mohr](http://www.emohr.com/) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/manfredMohrP196A)  
-![manfredMohrP196A](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/manfredMohrP196A_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/manfredMohrP196A_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/Tpqix1P.gifv"></td>
+    </tr>
+</table>
 
 
 'veraMolnarTrapezium' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Quin Kennedy](instagram.com/quinkennedy/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/veraMolnarTrapezium)  
