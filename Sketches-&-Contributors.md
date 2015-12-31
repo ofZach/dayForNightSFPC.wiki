@@ -32,7 +32,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/rodrigoBelfort_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/yOcDEBw.gif"></td>
+        <td width="50%"><img src="http://i.imgur.com/wZs8NXO.gif"></td>
     </tr>
 </table>
 
@@ -296,7 +296,12 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 
 
 'mgsRileyEllipsesAndSquares' inspired by [Bridget Riley](https://github.com/ofZach/dayForNightSFPC/wiki/Bridget-Riley) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsRileyEllipsesAndSquares)  
-![mgsRileyEllipsesAndSquares](https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsRileyEllipsesAndSquares_scene.png)
+<table>
+    <tr valign="top">
+        <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/mgsRileyEllipsesAndSquares_scene.png"></td>
+        <td width="50%"><img src="http://i.imgur.com/VvsmPMB.gif"></td>
+    </tr>
+</table>
 
 
 'mgsVeraMolnarLineStudy' inspired by [Vera-Molnar](https://github.com/ofZach/dayForNightSFPC/wiki/Vera-Molnar) and re-coded by: [Michael Simpson](http://mgs.nyc/), [code](https://github.com/ofZach/dayForNightSFPC/tree/master/src/scenes/mgsVeraMolnarLineStudy)  
