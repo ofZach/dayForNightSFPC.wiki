@@ -158,7 +158,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/anastasisRileyScene_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/0nsiLEn.gifv"></td>
+        <td width="50%"><img src="http://i.imgur.com/W3lrqeQ.gif"></td>
     </tr>
 </table>
 
@@ -203,7 +203,7 @@ These are sketches that appeared in the 2015 _Day for Night_ festival in Houston
 <table>
     <tr valign="top">
         <td width="50%"><img src="https://github.com/ofZach/dayForNightSFPC/blob/master/docs/images/manfredMohrP196A_scene.png"></td>
-        <td width="50%"><img src="http://i.imgur.com/Tpqix1P.gifv"></td>
+        <td width="50%"><img src="http://i.imgur.com/Tpqix1P.gif"></td>
     </tr>
 </table>
 
