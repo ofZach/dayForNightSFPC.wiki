@@ -41,7 +41,7 @@ excerpt from interview with DINCA
 
 
 ## Publications
-* [The Glitch Momentum](http://http://networkcultures.org/_uploads/NN%234_RosaMenkman.pdf)
+* [The Glitch Momentum](http://networkcultures.org/blog/publication/no-04-the-glitch-momentum-rosa-menkman/)
 
 ## Examples
 ![works](http://www.blendbureaux.com/wp-content/uploads/2014/08/5268984910_3dfeac3361_b.jpg)
